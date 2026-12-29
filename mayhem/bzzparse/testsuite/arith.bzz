@@ -1,0 +1,7 @@
+log("sum=", 2 + 3 * 4)
+log("div=", 7 / 2)
+log("fdiv=", 7.0 / 2.0)
+log("mod=", 17 % 5)
+log("neg=", -(3 - 10))
+log("cmp=", 3 < 4, " ", 3 >= 4, " ", 5 == 5)
+log("bool=", 1 and 0, " ", 1 or 0, " ", not 1)

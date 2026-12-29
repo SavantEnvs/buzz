@@ -1,0 +1,208 @@
+!30
+'log
+'this
+' 
+'is
+'a
+'test
+'f
+'io
+'fopen
+'../../src/testing/testhexagon.bzz
+'r
+'error_message
+'(
+'errno
+')
+'fforeach
+'name
+': 
+'fclose
+'g
+'blurb
+'w
+'fwrite
+'Ma
+'Porca
+'Puttana
+'Maiala
+'E
+'Davvero
+'Pero
+
+	nop
+
+@__label_0
+	pushnil	|1,3,/tmp/w/testio.bzz
+	pushs 0	|1,3,/tmp/w/testio.bzz
+	gload	|1,3,/tmp/w/testio.bzz
+	pushs 1	|1,4,/tmp/w/testio.bzz
+	pushs 2	|1,12,/tmp/w/testio.bzz
+	pushs 3	|1,17,/tmp/w/testio.bzz
+	pushs 2	|1,23,/tmp/w/testio.bzz
+	pushs 4	|1,28,/tmp/w/testio.bzz
+	pushs 2	|1,33,/tmp/w/testio.bzz
+	pushs 5	|1,38,/tmp/w/testio.bzz
+	pushi 7	|3,0,/tmp/w/testio.bzz
+	callc	|3,0,/tmp/w/testio.bzz
+	pop	|3,0,/tmp/w/testio.bzz
+	pushs 6	|3,2,/tmp/w/testio.bzz
+	pushs 7	|3,6,/tmp/w/testio.bzz
+	gload	|3,6,/tmp/w/testio.bzz
+	dup	|3,12,/tmp/w/testio.bzz
+	pushs 8	|3,12,/tmp/w/testio.bzz
+	tget	|3,12,/tmp/w/testio.bzz
+	pushs 9	|3,13,/tmp/w/testio.bzz
+	pushs 10	|3,50,/tmp/w/testio.bzz
+	pushi 2	|5,0,/tmp/w/testio.bzz
+	callc	|5,0,/tmp/w/testio.bzz
+	gstore	|5,0,/tmp/w/testio.bzz
+	pushs 6	|5,8,/tmp/w/testio.bzz
+	gload	|5,8,/tmp/w/testio.bzz
+	lnot	|5,8,/tmp/w/testio.bzz
+	jumpz @__label_1	|5,10,/tmp/w/testio.bzz
+	pushnil	|6,5,/tmp/w/testio.bzz
+	pushs 0	|6,5,/tmp/w/testio.bzz
+	gload	|6,5,/tmp/w/testio.bzz
+	pushs 7	|6,8,/tmp/w/testio.bzz
+	gload	|6,8,/tmp/w/testio.bzz
+	pushs 11	|6,22,/tmp/w/testio.bzz
+	tget	|6,22,/tmp/w/testio.bzz
+	pushs 12	|6,24,/tmp/w/testio.bzz
+	pushs 7	|6,31,/tmp/w/testio.bzz
+	gload	|6,31,/tmp/w/testio.bzz
+	pushs 13	|6,37,/tmp/w/testio.bzz
+	tget	|6,37,/tmp/w/testio.bzz
+	pushs 14	|6,39,/tmp/w/testio.bzz
+	pushi 4	|7,0,/tmp/w/testio.bzz
+	callc	|7,0,/tmp/w/testio.bzz
+	pop	|7,0,/tmp/w/testio.bzz
+	jump @__label_2	|8,5,/tmp/w/testio.bzz
+@__label_1	|8,5,/tmp/w/testio.bzz
+	pushnil	|9,5,/tmp/w/testio.bzz
+	pushs 0	|9,5,/tmp/w/testio.bzz
+	gload	|9,5,/tmp/w/testio.bzz
+	pushs 7	|9,8,/tmp/w/testio.bzz
+	gload	|9,8,/tmp/w/testio.bzz
+	pushs 11	|9,22,/tmp/w/testio.bzz
+	tget	|9,22,/tmp/w/testio.bzz
+	pushs 12	|9,24,/tmp/w/testio.bzz
+	pushs 7	|9,31,/tmp/w/testio.bzz
+	gload	|9,31,/tmp/w/testio.bzz
+	pushs 13	|9,37,/tmp/w/testio.bzz
+	tget	|9,37,/tmp/w/testio.bzz
+	pushs 14	|9,39,/tmp/w/testio.bzz
+	pushi 4	|10,2,/tmp/w/testio.bzz
+	callc	|10,2,/tmp/w/testio.bzz
+	pop	|10,2,/tmp/w/testio.bzz
+	pushs 7	|10,4,/tmp/w/testio.bzz
+	gload	|10,4,/tmp/w/testio.bzz
+	dup	|10,13,/tmp/w/testio.bzz
+	pushs 15	|10,13,/tmp/w/testio.bzz
+	tget	|10,13,/tmp/w/testio.bzz
+	pushs 6	|10,15,/tmp/w/testio.bzz
+	gload	|10,15,/tmp/w/testio.bzz
+	pushl @__label_3	|10,17,/tmp/w/testio.bzz
+	pushi 2	|13,0,/tmp/w/testio.bzz
+	callc	|13,0,/tmp/w/testio.bzz
+	pop	|13,0,/tmp/w/testio.bzz
+@__label_2	|14,0,/tmp/w/testio.bzz
+	pushs 7	|14,2,/tmp/w/testio.bzz
+	gload	|14,2,/tmp/w/testio.bzz
+	dup	|14,9,/tmp/w/testio.bzz
+	pushs 18	|14,9,/tmp/w/testio.bzz
+	tget	|14,9,/tmp/w/testio.bzz
+	pushs 6	|14,11,/tmp/w/testio.bzz
+	gload	|14,11,/tmp/w/testio.bzz
+	pushi 1	|16,0,/tmp/w/testio.bzz
+	callc	|16,0,/tmp/w/testio.bzz
+	pop	|16,0,/tmp/w/testio.bzz
+	pushs 19	|16,2,/tmp/w/testio.bzz
+	pushs 7	|16,6,/tmp/w/testio.bzz
+	gload	|16,6,/tmp/w/testio.bzz
+	dup	|16,12,/tmp/w/testio.bzz
+	pushs 8	|16,12,/tmp/w/testio.bzz
+	tget	|16,12,/tmp/w/testio.bzz
+	pushs 20	|16,13,/tmp/w/testio.bzz
+	pushs 21	|16,22,/tmp/w/testio.bzz
+	pushi 2	|17,0,/tmp/w/testio.bzz
+	callc	|17,0,/tmp/w/testio.bzz
+	gstore	|17,0,/tmp/w/testio.bzz
+	pushs 19	|17,8,/tmp/w/testio.bzz
+	gload	|17,8,/tmp/w/testio.bzz
+	lnot	|17,8,/tmp/w/testio.bzz
+	jumpz @__label_4	|17,10,/tmp/w/testio.bzz
+	pushnil	|18,5,/tmp/w/testio.bzz
+	pushs 0	|18,5,/tmp/w/testio.bzz
+	gload	|18,5,/tmp/w/testio.bzz
+	pushs 7	|18,8,/tmp/w/testio.bzz
+	gload	|18,8,/tmp/w/testio.bzz
+	pushs 11	|18,22,/tmp/w/testio.bzz
+	tget	|18,22,/tmp/w/testio.bzz
+	pushs 12	|18,24,/tmp/w/testio.bzz
+	pushs 7	|18,31,/tmp/w/testio.bzz
+	gload	|18,31,/tmp/w/testio.bzz
+	pushs 13	|18,37,/tmp/w/testio.bzz
+	tget	|18,37,/tmp/w/testio.bzz
+	pushs 14	|18,39,/tmp/w/testio.bzz
+	pushi 4	|19,0,/tmp/w/testio.bzz
+	callc	|19,0,/tmp/w/testio.bzz
+	pop	|19,0,/tmp/w/testio.bzz
+	jump @__label_5	|20,5,/tmp/w/testio.bzz
+@__label_4	|20,5,/tmp/w/testio.bzz
+	pushs 7	|21,4,/tmp/w/testio.bzz
+	gload	|21,4,/tmp/w/testio.bzz
+	dup	|21,11,/tmp/w/testio.bzz
+	pushs 22	|21,11,/tmp/w/testio.bzz
+	tget	|21,11,/tmp/w/testio.bzz
+	pushs 19	|21,13,/tmp/w/testio.bzz
+	gload	|21,13,/tmp/w/testio.bzz
+	pushs 23	|21,15,/tmp/w/testio.bzz
+	pushs 24	|21,21,/tmp/w/testio.bzz
+	pushs 25	|21,30,/tmp/w/testio.bzz
+	pushs 26	|21,41,/tmp/w/testio.bzz
+	pushi 5	|22,2,/tmp/w/testio.bzz
+	callc	|22,2,/tmp/w/testio.bzz
+	pop	|22,2,/tmp/w/testio.bzz
+	pushs 7	|22,4,/tmp/w/testio.bzz
+	gload	|22,4,/tmp/w/testio.bzz
+	dup	|22,11,/tmp/w/testio.bzz
+	pushs 22	|22,11,/tmp/w/testio.bzz
+	tget	|22,11,/tmp/w/testio.bzz
+	pushs 19	|22,13,/tmp/w/testio.bzz
+	gload	|22,13,/tmp/w/testio.bzz
+	pushs 27	|22,15,/tmp/w/testio.bzz
+	pushs 28	|22,20,/tmp/w/testio.bzz
+	pushs 29	|22,31,/tmp/w/testio.bzz
+	pushi 4	|23,0,/tmp/w/testio.bzz
+	callc	|23,0,/tmp/w/testio.bzz
+	pop	|23,0,/tmp/w/testio.bzz
+@__label_5	|24,0,/tmp/w/testio.bzz
+	pushs 7	|24,2,/tmp/w/testio.bzz
+	gload	|24,2,/tmp/w/testio.bzz
+	dup	|24,9,/tmp/w/testio.bzz
+	pushs 18	|24,9,/tmp/w/testio.bzz
+	tget	|24,9,/tmp/w/testio.bzz
+	pushs 19	|24,11,/tmp/w/testio.bzz
+	gload	|24,11,/tmp/w/testio.bzz
+	pushi 1	|0,1,(null)
+	callc	|0,1,(null)
+	pop	|0,1,(null)
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_3
+	pushnil	|11,9,/tmp/w/testio.bzz
+	pushs 0	|11,9,/tmp/w/testio.bzz
+	gload	|11,9,/tmp/w/testio.bzz
+	pushs 6	|11,11,/tmp/w/testio.bzz
+	gload	|11,11,/tmp/w/testio.bzz
+	pushs 16	|11,16,/tmp/w/testio.bzz
+	tget	|11,16,/tmp/w/testio.bzz
+	pushs 17	|11,18,/tmp/w/testio.bzz
+	lload 0	|11,28,/tmp/w/testio.bzz
+	pushi 3	|12,4,/tmp/w/testio.bzz
+	callc	|12,4,/tmp/w/testio.bzz
+	pop	|12,4,/tmp/w/testio.bzz
+	ret0	|12,5,/tmp/w/testio.bzz

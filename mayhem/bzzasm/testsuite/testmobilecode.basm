@@ -1,0 +1,122 @@
+!15
+'f
+'init
+'vs
+'stigmergy
+'create
+'id
+'t
+'closure
+'put
+'step
+'u
+'get
+'debug
+'nil
+'destroy
+
+	pushs 0
+	pushcn @__label_1
+	gstore
+	pushs 1
+	pushcn @__label_2
+	gstore
+	pushs 9
+	pushcn @__label_5
+	gstore
+	pushs 14
+	pushcn @__label_8
+	gstore
+	nop
+
+@__label_0
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	lload 1	|3,0,/tmp/w/testmobilecode.bzz
+	ret1	|3,0,/tmp/w/testmobilecode.bzz
+	ret0	|5,0,/tmp/w/testmobilecode.bzz
+
+@__label_2
+	pushs 2	|6,4,/tmp/w/testmobilecode.bzz
+	pushs 3	|6,15,/tmp/w/testmobilecode.bzz
+	gload	|6,15,/tmp/w/testmobilecode.bzz
+	dup	|6,22,/tmp/w/testmobilecode.bzz
+	pushs 4	|6,22,/tmp/w/testmobilecode.bzz
+	tget	|6,22,/tmp/w/testmobilecode.bzz
+	pushi 1	|6,23,/tmp/w/testmobilecode.bzz
+	pushi 1	|7,1,/tmp/w/testmobilecode.bzz
+	callc	|7,1,/tmp/w/testmobilecode.bzz
+	gstore	|7,1,/tmp/w/testmobilecode.bzz
+	pushs 5	|7,7,/tmp/w/testmobilecode.bzz
+	gload	|7,7,/tmp/w/testmobilecode.bzz
+	pushi 1	|7,10,/tmp/w/testmobilecode.bzz
+	eq	|7,11,/tmp/w/testmobilecode.bzz
+	jumpz @__label_3	|7,13,/tmp/w/testmobilecode.bzz
+	pushs 6	|8,6,/tmp/w/testmobilecode.bzz
+	pusht	|8,10,/tmp/w/testmobilecode.bzz
+	dup	|8,10,/tmp/w/testmobilecode.bzz
+	pushs 7	|8,11,/tmp/w/testmobilecode.bzz
+	pushs 0	|8,23,/tmp/w/testmobilecode.bzz
+	gload	|8,23,/tmp/w/testmobilecode.bzz
+	tput	|8,23,/tmp/w/testmobilecode.bzz
+	gstore	|9,4,/tmp/w/testmobilecode.bzz
+	pushs 2	|9,6,/tmp/w/testmobilecode.bzz
+	gload	|9,6,/tmp/w/testmobilecode.bzz
+	dup	|9,10,/tmp/w/testmobilecode.bzz
+	pushs 8	|9,10,/tmp/w/testmobilecode.bzz
+	tget	|9,10,/tmp/w/testmobilecode.bzz
+	pushs 6	|9,11,/tmp/w/testmobilecode.bzz
+	pushs 6	|9,17,/tmp/w/testmobilecode.bzz
+	gload	|9,17,/tmp/w/testmobilecode.bzz
+	pushi 2	|10,2,/tmp/w/testmobilecode.bzz
+	callc	|10,2,/tmp/w/testmobilecode.bzz
+	pop	|10,2,/tmp/w/testmobilecode.bzz
+@__label_3	|11,0,/tmp/w/testmobilecode.bzz
+	ret0	|13,0,/tmp/w/testmobilecode.bzz
+
+@__label_5
+	pushs 10	|14,4,/tmp/w/testmobilecode.bzz
+	pushs 2	|14,8,/tmp/w/testmobilecode.bzz
+	gload	|14,8,/tmp/w/testmobilecode.bzz
+	dup	|14,12,/tmp/w/testmobilecode.bzz
+	pushs 11	|14,12,/tmp/w/testmobilecode.bzz
+	tget	|14,12,/tmp/w/testmobilecode.bzz
+	pushs 6	|14,13,/tmp/w/testmobilecode.bzz
+	pushi 1	|15,2,/tmp/w/testmobilecode.bzz
+	callc	|15,2,/tmp/w/testmobilecode.bzz
+	gstore	|15,2,/tmp/w/testmobilecode.bzz
+	pushs 10	|15,6,/tmp/w/testmobilecode.bzz
+	gload	|15,6,/tmp/w/testmobilecode.bzz
+	jumpz @__label_6	|15,8,/tmp/w/testmobilecode.bzz
+	pushnil	|15,13,/tmp/w/testmobilecode.bzz
+	pushs 12	|15,13,/tmp/w/testmobilecode.bzz
+	gload	|15,13,/tmp/w/testmobilecode.bzz
+	pushs 10	|15,15,/tmp/w/testmobilecode.bzz
+	gload	|15,15,/tmp/w/testmobilecode.bzz
+	dup	|15,23,/tmp/w/testmobilecode.bzz
+	pushs 7	|15,23,/tmp/w/testmobilecode.bzz
+	tget	|15,23,/tmp/w/testmobilecode.bzz
+	pushs 5	|15,26,/tmp/w/testmobilecode.bzz
+	gload	|15,26,/tmp/w/testmobilecode.bzz
+	pushi 1	|15,27,/tmp/w/testmobilecode.bzz
+	callc	|15,27,/tmp/w/testmobilecode.bzz
+	pushi 1	|16,2,/tmp/w/testmobilecode.bzz
+	callc	|16,2,/tmp/w/testmobilecode.bzz
+	pop	|16,2,/tmp/w/testmobilecode.bzz
+	jump @__label_7	|16,7,/tmp/w/testmobilecode.bzz
+@__label_6	|16,7,/tmp/w/testmobilecode.bzz
+	pushnil	|16,12,/tmp/w/testmobilecode.bzz
+	pushs 12	|16,12,/tmp/w/testmobilecode.bzz
+	gload	|16,12,/tmp/w/testmobilecode.bzz
+	pushs 13	|16,13,/tmp/w/testmobilecode.bzz
+	pushi 1	|17,0,/tmp/w/testmobilecode.bzz
+	callc	|17,0,/tmp/w/testmobilecode.bzz
+	pop	|17,0,/tmp/w/testmobilecode.bzz
+@__label_7	|17,0,/tmp/w/testmobilecode.bzz
+	ret0	|19,0,/tmp/w/testmobilecode.bzz
+
+@__label_8
+	ret0	|0,1,(null)

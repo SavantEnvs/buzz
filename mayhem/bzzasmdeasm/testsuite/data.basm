@@ -1,0 +1,176 @@
+!23
+'t
+'a
+'b
+'three
+'log
+'a+b=
+'size=
+'size
+'idx=
+'mk
+'times6
+'closure=
+'str=
+'string
+'length
+'hello
+' 
+'sub
+'hello world
+'math=
+'math
+'sqrt
+'abs
+
+	nop
+
+@__label_0
+	pushs 0	|1,4,/tmp/w/data.bzz
+	pusht	|1,9,/tmp/w/data.bzz
+	gstore	|2,0,/tmp/w/data.bzz
+	pushs 0	|2,1,/tmp/w/data.bzz
+	gload	|2,1,/tmp/w/data.bzz
+	pushs 1	|2,4,/tmp/w/data.bzz
+	pushi 10	|2,6,/tmp/w/data.bzz
+	tput	|3,0,/tmp/w/data.bzz
+	pushs 0	|3,1,/tmp/w/data.bzz
+	gload	|3,1,/tmp/w/data.bzz
+	pushs 2	|3,4,/tmp/w/data.bzz
+	pushi 32	|3,6,/tmp/w/data.bzz
+	tput	|4,0,/tmp/w/data.bzz
+	pushs 0	|4,1,/tmp/w/data.bzz
+	gload	|4,1,/tmp/w/data.bzz
+	pushi 3	|4,2,/tmp/w/data.bzz
+	pushs 3	|4,7,/tmp/w/data.bzz
+	tput	|5,0,/tmp/w/data.bzz
+	pushnil	|5,3,/tmp/w/data.bzz
+	pushs 4	|5,3,/tmp/w/data.bzz
+	gload	|5,3,/tmp/w/data.bzz
+	pushs 5	|5,4,/tmp/w/data.bzz
+	pushs 0	|5,13,/tmp/w/data.bzz
+	gload	|5,13,/tmp/w/data.bzz
+	pushs 1	|5,16,/tmp/w/data.bzz
+	tget	|5,16,/tmp/w/data.bzz
+	pushs 0	|5,19,/tmp/w/data.bzz
+	gload	|5,19,/tmp/w/data.bzz
+	pushs 2	|5,21,/tmp/w/data.bzz
+	tget	|5,21,/tmp/w/data.bzz
+	add	|5,21,/tmp/w/data.bzz
+	pushi 2	|6,0,/tmp/w/data.bzz
+	callc	|6,0,/tmp/w/data.bzz
+	pop	|6,0,/tmp/w/data.bzz
+	pushnil	|6,3,/tmp/w/data.bzz
+	pushs 4	|6,3,/tmp/w/data.bzz
+	gload	|6,3,/tmp/w/data.bzz
+	pushs 6	|6,4,/tmp/w/data.bzz
+	pushnil	|6,17,/tmp/w/data.bzz
+	pushs 7	|6,17,/tmp/w/data.bzz
+	gload	|6,17,/tmp/w/data.bzz
+	pushs 0	|6,19,/tmp/w/data.bzz
+	gload	|6,19,/tmp/w/data.bzz
+	pushi 1	|6,20,/tmp/w/data.bzz
+	callc	|6,20,/tmp/w/data.bzz
+	pushi 2	|7,0,/tmp/w/data.bzz
+	callc	|7,0,/tmp/w/data.bzz
+	pop	|7,0,/tmp/w/data.bzz
+	pushnil	|7,3,/tmp/w/data.bzz
+	pushs 4	|7,3,/tmp/w/data.bzz
+	gload	|7,3,/tmp/w/data.bzz
+	pushs 8	|7,4,/tmp/w/data.bzz
+	pushs 0	|7,13,/tmp/w/data.bzz
+	gload	|7,13,/tmp/w/data.bzz
+	pushi 3	|7,14,/tmp/w/data.bzz
+	tget	|7,16,/tmp/w/data.bzz
+	pushi 2	|8,0,/tmp/w/data.bzz
+	callc	|8,0,/tmp/w/data.bzz
+	pop	|8,0,/tmp/w/data.bzz
+	pushs 9	|8,4,/tmp/w/data.bzz
+	pushl @__label_1	|8,9,/tmp/w/data.bzz
+	gstore	|9,0,/tmp/w/data.bzz
+	pushs 10	|9,4,/tmp/w/data.bzz
+	pushnil	|9,15,/tmp/w/data.bzz
+	pushs 9	|9,15,/tmp/w/data.bzz
+	gload	|9,15,/tmp/w/data.bzz
+	pushi 6	|9,16,/tmp/w/data.bzz
+	pushi 1	|10,0,/tmp/w/data.bzz
+	callc	|10,0,/tmp/w/data.bzz
+	gstore	|10,0,/tmp/w/data.bzz
+	pushnil	|10,3,/tmp/w/data.bzz
+	pushs 4	|10,3,/tmp/w/data.bzz
+	gload	|10,3,/tmp/w/data.bzz
+	pushs 11	|10,4,/tmp/w/data.bzz
+	pushnil	|10,22,/tmp/w/data.bzz
+	pushs 10	|10,22,/tmp/w/data.bzz
+	gload	|10,22,/tmp/w/data.bzz
+	pushi 7	|10,23,/tmp/w/data.bzz
+	pushi 1	|10,25,/tmp/w/data.bzz
+	callc	|10,25,/tmp/w/data.bzz
+	pushi 2	|11,0,/tmp/w/data.bzz
+	callc	|11,0,/tmp/w/data.bzz
+	pop	|11,0,/tmp/w/data.bzz
+	pushnil	|11,3,/tmp/w/data.bzz
+	pushs 4	|11,3,/tmp/w/data.bzz
+	gload	|11,3,/tmp/w/data.bzz
+	pushs 12	|11,4,/tmp/w/data.bzz
+	pushs 13	|11,18,/tmp/w/data.bzz
+	gload	|11,18,/tmp/w/data.bzz
+	dup	|11,25,/tmp/w/data.bzz
+	pushs 14	|11,25,/tmp/w/data.bzz
+	tget	|11,25,/tmp/w/data.bzz
+	pushs 15	|11,26,/tmp/w/data.bzz
+	pushi 1	|11,34,/tmp/w/data.bzz
+	callc	|11,34,/tmp/w/data.bzz
+	pushs 16	|11,36,/tmp/w/data.bzz
+	pushs 13	|11,47,/tmp/w/data.bzz
+	gload	|11,47,/tmp/w/data.bzz
+	dup	|11,51,/tmp/w/data.bzz
+	pushs 17	|11,51,/tmp/w/data.bzz
+	tget	|11,51,/tmp/w/data.bzz
+	pushs 18	|11,52,/tmp/w/data.bzz
+	pushi 6	|11,67,/tmp/w/data.bzz
+	pushi 11	|11,70,/tmp/w/data.bzz
+	pushi 3	|11,73,/tmp/w/data.bzz
+	callc	|11,73,/tmp/w/data.bzz
+	pushi 4	|12,0,/tmp/w/data.bzz
+	callc	|12,0,/tmp/w/data.bzz
+	pop	|12,0,/tmp/w/data.bzz
+	pushnil	|12,3,/tmp/w/data.bzz
+	pushs 4	|12,3,/tmp/w/data.bzz
+	gload	|12,3,/tmp/w/data.bzz
+	pushs 19	|12,4,/tmp/w/data.bzz
+	pushs 20	|12,17,/tmp/w/data.bzz
+	gload	|12,17,/tmp/w/data.bzz
+	dup	|12,22,/tmp/w/data.bzz
+	pushs 21	|12,22,/tmp/w/data.bzz
+	tget	|12,22,/tmp/w/data.bzz
+	pushf 144.0	|12,23,/tmp/w/data.bzz
+	pushi 1	|12,29,/tmp/w/data.bzz
+	callc	|12,29,/tmp/w/data.bzz
+	pushs 16	|12,31,/tmp/w/data.bzz
+	pushs 20	|12,40,/tmp/w/data.bzz
+	gload	|12,40,/tmp/w/data.bzz
+	dup	|12,44,/tmp/w/data.bzz
+	pushs 22	|12,44,/tmp/w/data.bzz
+	tget	|12,44,/tmp/w/data.bzz
+	pushi -5	|12,46,/tmp/w/data.bzz
+	pushi 1	|12,48,/tmp/w/data.bzz
+	callc	|12,48,/tmp/w/data.bzz
+	pushi 4	|0,1,(null)
+	callc	|0,1,(null)
+	pop	|0,1,(null)
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	pushl @__label_2	|8,30,/tmp/w/data.bzz
+	ret1	|8,59,/tmp/w/data.bzz
+	ret0	|9,0,/tmp/w/data.bzz
+
+@__label_2
+	lload 1	|8,53,/tmp/w/data.bzz
+	lload 2	|8,57,/tmp/w/data.bzz
+	mul	|8,57,/tmp/w/data.bzz
+	ret1	|8,57,/tmp/w/data.bzz
+	ret0	|8,59,/tmp/w/data.bzz

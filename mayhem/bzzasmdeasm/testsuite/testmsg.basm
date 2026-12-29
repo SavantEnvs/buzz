@@ -1,0 +1,188 @@
+!22
+'SENDERS
+'RECEIVERS
+'TOPIC
+'topic
+'COUNTER
+'send
+'neighbors
+'broadcast
+'id
+'string
+'tostring
+'receive
+'listen
+'log
+'R
+': Got (
+',
+') from robot #
+'0
+'init
+'step
+'destroy
+
+	pushs 5
+	pushcn @__label_1
+	gstore
+	pushs 11
+	pushcn @__label_2
+	gstore
+	pushs 19
+	pushcn @__label_5
+	gstore
+	pushs 20
+	pushcn @__label_6
+	gstore
+	pushs 21
+	pushcn @__label_7
+	gstore
+	nop
+
+@__label_0
+	pushs 0	|4,10,/tmp/w/testmsg.bzz
+	pushi 1	|4,12,/tmp/w/testmsg.bzz
+	gstore	|5,0,/tmp/w/testmsg.bzz
+	pushs 1	|5,10,/tmp/w/testmsg.bzz
+	pushi 2	|5,12,/tmp/w/testmsg.bzz
+	gstore	|10,0,/tmp/w/testmsg.bzz
+	pushs 2	|10,10,/tmp/w/testmsg.bzz
+	pushs 3	|10,12,/tmp/w/testmsg.bzz
+	gstore	|11,0,/tmp/w/testmsg.bzz
+	pushs 4	|11,10,/tmp/w/testmsg.bzz
+	pushi 0	|11,12,/tmp/w/testmsg.bzz
+	gstore	|14,0,/tmp/w/testmsg.bzz
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	pushs 4	|15,10,/tmp/w/testmsg.bzz
+	pushs 4	|15,20,/tmp/w/testmsg.bzz
+	gload	|15,20,/tmp/w/testmsg.bzz
+	pushi 1	|15,22,/tmp/w/testmsg.bzz
+	add	|16,2,/tmp/w/testmsg.bzz
+	gstore	|16,2,/tmp/w/testmsg.bzz
+	pushs 6	|16,11,/tmp/w/testmsg.bzz
+	gload	|16,11,/tmp/w/testmsg.bzz
+	dup	|16,21,/tmp/w/testmsg.bzz
+	pushs 7	|16,21,/tmp/w/testmsg.bzz
+	tget	|16,21,/tmp/w/testmsg.bzz
+	pushs 2	|16,27,/tmp/w/testmsg.bzz
+	gload	|16,27,/tmp/w/testmsg.bzz
+	pushs 4	|16,36,/tmp/w/testmsg.bzz
+	gload	|16,36,/tmp/w/testmsg.bzz
+	pushi 100	|16,37,/tmp/w/testmsg.bzz
+	mul	|16,40,/tmp/w/testmsg.bzz
+	pushs 8	|16,43,/tmp/w/testmsg.bzz
+	gload	|16,43,/tmp/w/testmsg.bzz
+	add	|16,43,/tmp/w/testmsg.bzz
+	pushi 2	|17,2,/tmp/w/testmsg.bzz
+	callc	|17,2,/tmp/w/testmsg.bzz
+	pop	|17,2,/tmp/w/testmsg.bzz
+	pushs 6	|17,11,/tmp/w/testmsg.bzz
+	gload	|17,11,/tmp/w/testmsg.bzz
+	dup	|17,21,/tmp/w/testmsg.bzz
+	pushs 7	|17,21,/tmp/w/testmsg.bzz
+	tget	|17,21,/tmp/w/testmsg.bzz
+	pushs 9	|17,28,/tmp/w/testmsg.bzz
+	gload	|17,28,/tmp/w/testmsg.bzz
+	dup	|17,37,/tmp/w/testmsg.bzz
+	pushs 10	|17,37,/tmp/w/testmsg.bzz
+	tget	|17,37,/tmp/w/testmsg.bzz
+	pushs 8	|17,40,/tmp/w/testmsg.bzz
+	gload	|17,40,/tmp/w/testmsg.bzz
+	pushi 1	|17,41,/tmp/w/testmsg.bzz
+	callc	|17,41,/tmp/w/testmsg.bzz
+	pushs 4	|17,50,/tmp/w/testmsg.bzz
+	gload	|17,50,/tmp/w/testmsg.bzz
+	pushi 100	|17,51,/tmp/w/testmsg.bzz
+	mul	|17,54,/tmp/w/testmsg.bzz
+	pushs 8	|17,57,/tmp/w/testmsg.bzz
+	gload	|17,57,/tmp/w/testmsg.bzz
+	add	|17,57,/tmp/w/testmsg.bzz
+	pushi 2	|18,0,/tmp/w/testmsg.bzz
+	callc	|18,0,/tmp/w/testmsg.bzz
+	pop	|18,0,/tmp/w/testmsg.bzz
+	ret0	|21,0,/tmp/w/testmsg.bzz
+
+@__label_2
+	pushs 6	|22,11,/tmp/w/testmsg.bzz
+	gload	|22,11,/tmp/w/testmsg.bzz
+	dup	|22,18,/tmp/w/testmsg.bzz
+	pushs 12	|22,18,/tmp/w/testmsg.bzz
+	tget	|22,18,/tmp/w/testmsg.bzz
+	pushs 2	|22,24,/tmp/w/testmsg.bzz
+	gload	|22,24,/tmp/w/testmsg.bzz
+	pushl @__label_3	|22,26,/tmp/w/testmsg.bzz
+	pushi 2	|25,2,/tmp/w/testmsg.bzz
+	callc	|25,2,/tmp/w/testmsg.bzz
+	pop	|25,2,/tmp/w/testmsg.bzz
+	pushs 6	|25,11,/tmp/w/testmsg.bzz
+	gload	|25,11,/tmp/w/testmsg.bzz
+	dup	|25,18,/tmp/w/testmsg.bzz
+	pushs 12	|25,18,/tmp/w/testmsg.bzz
+	tget	|25,18,/tmp/w/testmsg.bzz
+	pushs 18	|25,19,/tmp/w/testmsg.bzz
+	pushl @__label_4	|25,24,/tmp/w/testmsg.bzz
+	pushi 2	|28,0,/tmp/w/testmsg.bzz
+	callc	|28,0,/tmp/w/testmsg.bzz
+	pop	|28,0,/tmp/w/testmsg.bzz
+	ret0	|30,0,/tmp/w/testmsg.bzz
+
+@__label_3
+	pushnil	|23,7,/tmp/w/testmsg.bzz
+	pushs 13	|23,7,/tmp/w/testmsg.bzz
+	gload	|23,7,/tmp/w/testmsg.bzz
+	pushs 14	|23,8,/tmp/w/testmsg.bzz
+	pushs 8	|23,15,/tmp/w/testmsg.bzz
+	gload	|23,15,/tmp/w/testmsg.bzz
+	pushs 15	|23,17,/tmp/w/testmsg.bzz
+	lload 1	|23,33,/tmp/w/testmsg.bzz
+	pushs 16	|23,35,/tmp/w/testmsg.bzz
+	lload 2	|23,47,/tmp/w/testmsg.bzz
+	pushs 17	|23,49,/tmp/w/testmsg.bzz
+	lload 3	|23,72,/tmp/w/testmsg.bzz
+	pushi 8	|24,2,/tmp/w/testmsg.bzz
+	callc	|24,2,/tmp/w/testmsg.bzz
+	pop	|24,2,/tmp/w/testmsg.bzz
+	ret0	|24,3,/tmp/w/testmsg.bzz
+
+@__label_4
+	pushnil	|26,7,/tmp/w/testmsg.bzz
+	pushs 13	|26,7,/tmp/w/testmsg.bzz
+	gload	|26,7,/tmp/w/testmsg.bzz
+	pushs 14	|26,8,/tmp/w/testmsg.bzz
+	pushs 8	|26,15,/tmp/w/testmsg.bzz
+	gload	|26,15,/tmp/w/testmsg.bzz
+	pushs 15	|26,17,/tmp/w/testmsg.bzz
+	lload 1	|26,33,/tmp/w/testmsg.bzz
+	pushs 16	|26,35,/tmp/w/testmsg.bzz
+	lload 2	|26,47,/tmp/w/testmsg.bzz
+	pushs 17	|26,49,/tmp/w/testmsg.bzz
+	lload 3	|26,72,/tmp/w/testmsg.bzz
+	pushi 8	|27,2,/tmp/w/testmsg.bzz
+	callc	|27,2,/tmp/w/testmsg.bzz
+	pop	|27,2,/tmp/w/testmsg.bzz
+	ret0	|27,3,/tmp/w/testmsg.bzz
+
+@__label_5
+	pushnil	|37,9,/tmp/w/testmsg.bzz
+	pushs 11	|37,9,/tmp/w/testmsg.bzz
+	gload	|37,9,/tmp/w/testmsg.bzz
+	pushi 0	|38,0,/tmp/w/testmsg.bzz
+	callc	|38,0,/tmp/w/testmsg.bzz
+	pop	|38,0,/tmp/w/testmsg.bzz
+	ret0	|40,0,/tmp/w/testmsg.bzz
+
+@__label_6
+	pushnil	|42,6,/tmp/w/testmsg.bzz
+	pushs 5	|42,6,/tmp/w/testmsg.bzz
+	gload	|42,6,/tmp/w/testmsg.bzz
+	pushi 0	|43,0,/tmp/w/testmsg.bzz
+	callc	|43,0,/tmp/w/testmsg.bzz
+	pop	|43,0,/tmp/w/testmsg.bzz
+	ret0	|45,0,/tmp/w/testmsg.bzz
+
+@__label_7
+	ret0	|0,1,(null)

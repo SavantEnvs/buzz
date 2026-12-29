@@ -1,0 +1,258 @@
+!20
+'f
+'g
+'a
+'foo
+'log
+'foo(); 
+'x
+'y
+'c
+'.x.y['c'](); 
+'<anonymous>(); 
+'d
+'e
+'b
+'z
+'getKey
+'t
+'bar
+'t2
+'t3
+
+	pushs 0
+	pushcn @__label_1
+	gstore
+	pushs 1
+	pushcn @__label_2
+	gstore
+	pushs 3
+	pushcn @__label_7
+	gstore
+	pushs 15
+	pushcn @__label_10
+	gstore
+	nop
+
+@__label_0
+	pushs 2	|9,5,/tmp/w/testparsing.bzz
+	gload	|9,5,/tmp/w/testparsing.bzz
+	pushi 3	|9,7,/tmp/w/testparsing.bzz
+	gt	|9,8,/tmp/w/testparsing.bzz
+	jumpz @__label_3	|9,10,/tmp/w/testparsing.bzz
+	pushnil	|9,11,/tmp/w/testparsing.bzz
+	pushs 0	|9,11,/tmp/w/testparsing.bzz
+	gload	|9,11,/tmp/w/testparsing.bzz
+	pushi 0	|10,0,/tmp/w/testparsing.bzz
+	callc	|10,0,/tmp/w/testparsing.bzz
+	pop	|10,0,/tmp/w/testparsing.bzz
+	jump @__label_4	|10,5,/tmp/w/testparsing.bzz
+@__label_3	|10,5,/tmp/w/testparsing.bzz
+	pushnil	|10,6,/tmp/w/testparsing.bzz
+	pushs 1	|10,6,/tmp/w/testparsing.bzz
+	gload	|10,6,/tmp/w/testparsing.bzz
+	pushi 0	|12,0,/tmp/w/testparsing.bzz
+	callc	|12,0,/tmp/w/testparsing.bzz
+	pop	|12,0,/tmp/w/testparsing.bzz
+@__label_4	|12,0,/tmp/w/testparsing.bzz
+	pushs 2	|12,5,/tmp/w/testparsing.bzz
+	gload	|12,5,/tmp/w/testparsing.bzz
+	pushi 2	|12,7,/tmp/w/testparsing.bzz
+	lt	|12,8,/tmp/w/testparsing.bzz
+	jumpz @__label_5	|12,10,/tmp/w/testparsing.bzz
+	pushnil	|13,3,/tmp/w/testparsing.bzz
+	pushs 0	|13,3,/tmp/w/testparsing.bzz
+	gload	|13,3,/tmp/w/testparsing.bzz
+	pushi 0	|14,2,/tmp/w/testparsing.bzz
+	callc	|14,2,/tmp/w/testparsing.bzz
+	pop	|14,2,/tmp/w/testparsing.bzz
+	pushnil	|14,3,/tmp/w/testparsing.bzz
+	pushs 1	|14,3,/tmp/w/testparsing.bzz
+	gload	|14,3,/tmp/w/testparsing.bzz
+	pushi 0	|15,0,/tmp/w/testparsing.bzz
+	callc	|15,0,/tmp/w/testparsing.bzz
+	pop	|15,0,/tmp/w/testparsing.bzz
+	jump @__label_6	|16,5,/tmp/w/testparsing.bzz
+@__label_5	|16,5,/tmp/w/testparsing.bzz
+	pushnil	|17,3,/tmp/w/testparsing.bzz
+	pushs 1	|17,3,/tmp/w/testparsing.bzz
+	gload	|17,3,/tmp/w/testparsing.bzz
+	pushi 0	|18,2,/tmp/w/testparsing.bzz
+	callc	|18,2,/tmp/w/testparsing.bzz
+	pop	|18,2,/tmp/w/testparsing.bzz
+	pushnil	|18,3,/tmp/w/testparsing.bzz
+	pushs 0	|18,3,/tmp/w/testparsing.bzz
+	gload	|18,3,/tmp/w/testparsing.bzz
+	pushi 0	|19,0,/tmp/w/testparsing.bzz
+	callc	|19,0,/tmp/w/testparsing.bzz
+	pop	|19,0,/tmp/w/testparsing.bzz
+@__label_6	|47,0,/tmp/w/testparsing.bzz
+	pushs 16	|73,2,/tmp/w/testparsing.bzz
+	pusht	|73,6,/tmp/w/testparsing.bzz
+	dup	|73,6,/tmp/w/testparsing.bzz
+	pushs 17	|73,7,/tmp/w/testparsing.bzz
+	pushs 3	|73,17,/tmp/w/testparsing.bzz
+	gload	|73,17,/tmp/w/testparsing.bzz
+	tput	|73,17,/tmp/w/testparsing.bzz
+	gstore	|75,0,/tmp/w/testparsing.bzz
+	pushnil	|75,3,/tmp/w/testparsing.bzz
+	pushs 3	|75,3,/tmp/w/testparsing.bzz
+	gload	|75,3,/tmp/w/testparsing.bzz
+	pushi 0	|78,0,/tmp/w/testparsing.bzz
+	callc	|78,0,/tmp/w/testparsing.bzz
+	pop	|78,0,/tmp/w/testparsing.bzz
+	pushs 18	|78,3,/tmp/w/testparsing.bzz
+	pushs 16	|78,6,/tmp/w/testparsing.bzz
+	gload	|78,6,/tmp/w/testparsing.bzz
+	dup	|78,10,/tmp/w/testparsing.bzz
+	pushs 17	|78,10,/tmp/w/testparsing.bzz
+	tget	|78,10,/tmp/w/testparsing.bzz
+	pushi 0	|81,0,/tmp/w/testparsing.bzz
+	callc	|81,0,/tmp/w/testparsing.bzz
+	gstore	|81,0,/tmp/w/testparsing.bzz
+	pushs 19	|81,3,/tmp/w/testparsing.bzz
+	pushs 18	|81,7,/tmp/w/testparsing.bzz
+	gload	|81,7,/tmp/w/testparsing.bzz
+	pushs 6	|81,9,/tmp/w/testparsing.bzz
+	tget	|81,9,/tmp/w/testparsing.bzz
+	pushs 7	|81,11,/tmp/w/testparsing.bzz
+	tget	|81,11,/tmp/w/testparsing.bzz
+	dup	|81,16,/tmp/w/testparsing.bzz
+	pushs 8	|81,12,/tmp/w/testparsing.bzz
+	tget	|81,16,/tmp/w/testparsing.bzz
+	pushi 0	|84,0,/tmp/w/testparsing.bzz
+	callc	|84,0,/tmp/w/testparsing.bzz
+	gstore	|84,0,/tmp/w/testparsing.bzz
+	pushnil	|84,2,/tmp/w/testparsing.bzz
+	pushs 19	|84,2,/tmp/w/testparsing.bzz
+	gload	|84,2,/tmp/w/testparsing.bzz
+	pushi 0	|87,0,/tmp/w/testparsing.bzz
+	callc	|87,0,/tmp/w/testparsing.bzz
+	pop	|87,0,/tmp/w/testparsing.bzz
+	pushnil	|87,18,/tmp/w/testparsing.bzz
+	pushs 16	|87,1,/tmp/w/testparsing.bzz
+	gload	|87,1,/tmp/w/testparsing.bzz
+	dup	|87,5,/tmp/w/testparsing.bzz
+	pushs 17	|87,5,/tmp/w/testparsing.bzz
+	tget	|87,5,/tmp/w/testparsing.bzz
+	pushi 0	|87,7,/tmp/w/testparsing.bzz
+	callc	|87,7,/tmp/w/testparsing.bzz
+	pushs 6	|87,9,/tmp/w/testparsing.bzz
+	tget	|87,9,/tmp/w/testparsing.bzz
+	pushs 7	|87,11,/tmp/w/testparsing.bzz
+	tget	|87,11,/tmp/w/testparsing.bzz
+	dup	|87,16,/tmp/w/testparsing.bzz
+	pushs 8	|87,12,/tmp/w/testparsing.bzz
+	tget	|87,16,/tmp/w/testparsing.bzz
+	pushi 0	|87,18,/tmp/w/testparsing.bzz
+	callc	|87,18,/tmp/w/testparsing.bzz
+	pushi 0	|90,0,/tmp/w/testparsing.bzz
+	callc	|90,0,/tmp/w/testparsing.bzz
+	pop	|90,0,/tmp/w/testparsing.bzz
+	pushs 18	|90,2,/tmp/w/testparsing.bzz
+	gload	|90,2,/tmp/w/testparsing.bzz
+	pushs 6	|90,3,/tmp/w/testparsing.bzz
+	tget	|90,7,/tmp/w/testparsing.bzz
+	pushs 7	|90,9,/tmp/w/testparsing.bzz
+	tget	|90,9,/tmp/w/testparsing.bzz
+	dup	|90,19,/tmp/w/testparsing.bzz
+	pushnil	|90,16,/tmp/w/testparsing.bzz
+	pushs 15	|90,16,/tmp/w/testparsing.bzz
+	gload	|90,16,/tmp/w/testparsing.bzz
+	pushi 0	|90,18,/tmp/w/testparsing.bzz
+	callc	|90,18,/tmp/w/testparsing.bzz
+	tget	|90,19,/tmp/w/testparsing.bzz
+	pushi 0	|0,1,(null)
+	callc	|0,1,(null)
+	pop	|0,1,(null)
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	pushi -1	|2,10,/tmp/w/testparsing.bzz
+	ret1	|3,0,/tmp/w/testparsing.bzz
+	ret0	|5,0,/tmp/w/testparsing.bzz
+
+@__label_2
+	pushi 1	|6,9,/tmp/w/testparsing.bzz
+	ret1	|7,0,/tmp/w/testparsing.bzz
+	ret0	|9,0,/tmp/w/testparsing.bzz
+
+@__label_7
+	pushnil	|48,5,/tmp/w/testparsing.bzz
+	pushs 4	|48,5,/tmp/w/testparsing.bzz
+	gload	|48,5,/tmp/w/testparsing.bzz
+	pushs 5	|48,6,/tmp/w/testparsing.bzz
+	lload 0	|48,21,/tmp/w/testparsing.bzz
+	pushi 2	|49,2,/tmp/w/testparsing.bzz
+	callc	|49,2,/tmp/w/testparsing.bzz
+	pop	|49,2,/tmp/w/testparsing.bzz
+	pusht	|50,4,/tmp/w/testparsing.bzz
+	dup	|50,4,/tmp/w/testparsing.bzz
+	pushs 6	|50,5,/tmp/w/testparsing.bzz
+	pusht	|51,6,/tmp/w/testparsing.bzz
+	dup	|51,6,/tmp/w/testparsing.bzz
+	pushs 7	|51,7,/tmp/w/testparsing.bzz
+	pusht	|52,8,/tmp/w/testparsing.bzz
+	dup	|52,8,/tmp/w/testparsing.bzz
+	pushs 8	|52,9,/tmp/w/testparsing.bzz
+	pushl @__label_8	|52,13,/tmp/w/testparsing.bzz
+	tput	|57,9,/tmp/w/testparsing.bzz
+	dup	|57,9,/tmp/w/testparsing.bzz
+	pushs 11	|58,9,/tmp/w/testparsing.bzz
+	pushi 1	|58,13,/tmp/w/testparsing.bzz
+	tput	|58,14,/tmp/w/testparsing.bzz
+	dup	|58,14,/tmp/w/testparsing.bzz
+	pushs 12	|59,9,/tmp/w/testparsing.bzz
+	pushi 2	|59,13,/tmp/w/testparsing.bzz
+	tput	|59,14,/tmp/w/testparsing.bzz
+	dup	|59,14,/tmp/w/testparsing.bzz
+	pushs 0	|60,9,/tmp/w/testparsing.bzz
+	pushi 3	|60,13,/tmp/w/testparsing.bzz
+	tput	|61,6,/tmp/w/testparsing.bzz
+	tput	|61,7,/tmp/w/testparsing.bzz
+	dup	|61,7,/tmp/w/testparsing.bzz
+	pushs 2	|62,7,/tmp/w/testparsing.bzz
+	pushi 1	|62,11,/tmp/w/testparsing.bzz
+	tput	|62,12,/tmp/w/testparsing.bzz
+	dup	|62,12,/tmp/w/testparsing.bzz
+	pushs 13	|63,7,/tmp/w/testparsing.bzz
+	pushi 2	|63,11,/tmp/w/testparsing.bzz
+	tput	|64,4,/tmp/w/testparsing.bzz
+	tput	|64,5,/tmp/w/testparsing.bzz
+	dup	|64,5,/tmp/w/testparsing.bzz
+	pushs 14	|65,5,/tmp/w/testparsing.bzz
+	pushi 0	|65,9,/tmp/w/testparsing.bzz
+	tput	|66,2,/tmp/w/testparsing.bzz
+	ret1	|67,0,/tmp/w/testparsing.bzz
+	ret0	|69,0,/tmp/w/testparsing.bzz
+
+@__label_8
+	pushnil	|53,13,/tmp/w/testparsing.bzz
+	pushs 4	|53,13,/tmp/w/testparsing.bzz
+	gload	|53,13,/tmp/w/testparsing.bzz
+	pushs 9	|53,14,/tmp/w/testparsing.bzz
+	lload 0	|53,35,/tmp/w/testparsing.bzz
+	pushi 2	|54,10,/tmp/w/testparsing.bzz
+	callc	|54,10,/tmp/w/testparsing.bzz
+	pop	|54,10,/tmp/w/testparsing.bzz
+	pushl @__label_9	|54,17,/tmp/w/testparsing.bzz
+	ret1	|57,8,/tmp/w/testparsing.bzz
+	ret0	|57,9,/tmp/w/testparsing.bzz
+
+@__label_9
+	pushnil	|55,15,/tmp/w/testparsing.bzz
+	pushs 4	|55,15,/tmp/w/testparsing.bzz
+	gload	|55,15,/tmp/w/testparsing.bzz
+	pushs 10	|55,16,/tmp/w/testparsing.bzz
+	lload 0	|55,39,/tmp/w/testparsing.bzz
+	pushi 2	|56,10,/tmp/w/testparsing.bzz
+	callc	|56,10,/tmp/w/testparsing.bzz
+	pop	|56,10,/tmp/w/testparsing.bzz
+	ret0	|57,8,/tmp/w/testparsing.bzz
+
+@__label_10
+	pushs 8	|70,9,/tmp/w/testparsing.bzz
+	ret1	|71,0,/tmp/w/testparsing.bzz
+	ret0	|73,0,/tmp/w/testparsing.bzz

@@ -1,0 +1,49 @@
+!2
+'f
+'log
+
+	pushs 0
+	pushcn @__label_1
+	gstore
+	nop
+
+@__label_0
+	pushnil	|8,1,/tmp/w/testfor.bzz
+	pushs 0	|8,1,/tmp/w/testfor.bzz
+	gload	|8,1,/tmp/w/testfor.bzz
+	pushi 0	|0,1,(null)
+	callc	|0,1,(null)
+	pop	|0,1,(null)
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	pushnil	|3,2,/tmp/w/testfor.bzz
+	lstore 1	|3,2,/tmp/w/testfor.bzz
+	pushi 0	|3,10,/tmp/w/testfor.bzz
+	lstore 1	|3,11,/tmp/w/testfor.bzz
+@__label_2	|3,13,/tmp/w/testfor.bzz
+	lload 1	|3,15,/tmp/w/testfor.bzz
+	pushi 10	|3,17,/tmp/w/testfor.bzz
+	lt	|3,19,/tmp/w/testfor.bzz
+	jumpnz @__label_4	|3,21,/tmp/w/testfor.bzz
+	jump @__label_5	|3,21,/tmp/w/testfor.bzz
+@__label_3	|3,21,/tmp/w/testfor.bzz
+	lload 1	|3,27,/tmp/w/testfor.bzz
+	pushi 1	|3,29,/tmp/w/testfor.bzz
+	add	|3,30,/tmp/w/testfor.bzz
+	lstore 1	|3,30,/tmp/w/testfor.bzz
+	jump @__label_2	|3,32,/tmp/w/testfor.bzz
+@__label_4	|3,32,/tmp/w/testfor.bzz
+	pushnil	|4,7,/tmp/w/testfor.bzz
+	pushs 1	|4,7,/tmp/w/testfor.bzz
+	gload	|4,7,/tmp/w/testfor.bzz
+	lload 1	|4,9,/tmp/w/testfor.bzz
+	pushi 1	|5,2,/tmp/w/testfor.bzz
+	callc	|5,2,/tmp/w/testfor.bzz
+	pop	|5,2,/tmp/w/testfor.bzz
+	jump @__label_3	|6,0,/tmp/w/testfor.bzz
+@__label_5	|6,0,/tmp/w/testfor.bzz
+	lremove 1	|8,0,/tmp/w/testfor.bzz
+	ret0	|8,0,/tmp/w/testfor.bzz

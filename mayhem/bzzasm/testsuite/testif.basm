@@ -1,0 +1,191 @@
+!13
+'a
+'b
+'log
+'a != b
+'unsupported
+'(3-1) != (6*7)
+'AA
+'BB
+'String issue
+'state
+'IDLE
+'GOHOME
+'IDLE != GOHOME
+
+	nop
+
+@__label_0
+	pushs 0	|1,4,/tmp/w/testif.bzz
+	pushi 3	|1,8,/tmp/w/testif.bzz
+	pushi 1	|1,10,/tmp/w/testif.bzz
+	sub	|2,0,/tmp/w/testif.bzz
+	gstore	|2,0,/tmp/w/testif.bzz
+	pushs 1	|2,4,/tmp/w/testif.bzz
+	pushi 6	|2,8,/tmp/w/testif.bzz
+	pushi 7	|2,10,/tmp/w/testif.bzz
+	mul	|4,0,/tmp/w/testif.bzz
+	gstore	|4,0,/tmp/w/testif.bzz
+	pushs 0	|4,6,/tmp/w/testif.bzz
+	gload	|4,6,/tmp/w/testif.bzz
+	pushs 1	|4,10,/tmp/w/testif.bzz
+	gload	|4,10,/tmp/w/testif.bzz
+	neq	|4,10,/tmp/w/testif.bzz
+	jumpz @__label_1	|4,12,/tmp/w/testif.bzz
+	pushnil	|5,5,/tmp/w/testif.bzz
+	pushs 2	|5,5,/tmp/w/testif.bzz
+	gload	|5,5,/tmp/w/testif.bzz
+	pushs 3	|5,6,/tmp/w/testif.bzz
+	pushi 1	|6,0,/tmp/w/testif.bzz
+	callc	|6,0,/tmp/w/testif.bzz
+	pop	|6,0,/tmp/w/testif.bzz
+	jump @__label_2	|7,5,/tmp/w/testif.bzz
+@__label_1	|7,5,/tmp/w/testif.bzz
+	pushnil	|8,5,/tmp/w/testif.bzz
+	pushs 2	|8,5,/tmp/w/testif.bzz
+	gload	|8,5,/tmp/w/testif.bzz
+	pushs 4	|8,6,/tmp/w/testif.bzz
+	pushi 1	|9,0,/tmp/w/testif.bzz
+	callc	|9,0,/tmp/w/testif.bzz
+	pop	|9,0,/tmp/w/testif.bzz
+@__label_2	|11,0,/tmp/w/testif.bzz
+	pushi 3	|11,4,/tmp/w/testif.bzz
+	pushi 1	|11,6,/tmp/w/testif.bzz
+	sub	|11,8,/tmp/w/testif.bzz
+	pushi 6	|11,11,/tmp/w/testif.bzz
+	pushi 7	|11,13,/tmp/w/testif.bzz
+	mul	|11,14,/tmp/w/testif.bzz
+	neq	|11,14,/tmp/w/testif.bzz
+	jumpz @__label_3	|11,16,/tmp/w/testif.bzz
+	pushnil	|12,5,/tmp/w/testif.bzz
+	pushs 2	|12,5,/tmp/w/testif.bzz
+	gload	|12,5,/tmp/w/testif.bzz
+	pushs 5	|12,6,/tmp/w/testif.bzz
+	pushi 1	|13,0,/tmp/w/testif.bzz
+	callc	|13,0,/tmp/w/testif.bzz
+	pop	|13,0,/tmp/w/testif.bzz
+	jump @__label_4	|14,5,/tmp/w/testif.bzz
+@__label_3	|14,5,/tmp/w/testif.bzz
+	pushnil	|15,5,/tmp/w/testif.bzz
+	pushs 2	|15,5,/tmp/w/testif.bzz
+	gload	|15,5,/tmp/w/testif.bzz
+	pushs 4	|15,6,/tmp/w/testif.bzz
+	pushi 1	|16,0,/tmp/w/testif.bzz
+	callc	|16,0,/tmp/w/testif.bzz
+	pop	|16,0,/tmp/w/testif.bzz
+@__label_4	|18,0,/tmp/w/testif.bzz
+	pushi 3	|18,4,/tmp/w/testif.bzz
+	pushi 1	|18,6,/tmp/w/testif.bzz
+	sub	|18,8,/tmp/w/testif.bzz
+	pushi 6	|18,11,/tmp/w/testif.bzz
+	pushi 7	|18,13,/tmp/w/testif.bzz
+	mul	|18,14,/tmp/w/testif.bzz
+	neq	|18,14,/tmp/w/testif.bzz
+	jumpz @__label_5	|19,0,/tmp/w/testif.bzz
+	pushnil	|20,5,/tmp/w/testif.bzz
+	pushs 2	|20,5,/tmp/w/testif.bzz
+	gload	|20,5,/tmp/w/testif.bzz
+	pushs 5	|20,6,/tmp/w/testif.bzz
+	pushi 1	|21,0,/tmp/w/testif.bzz
+	callc	|21,0,/tmp/w/testif.bzz
+	pop	|21,0,/tmp/w/testif.bzz
+	jump @__label_6	|22,5,/tmp/w/testif.bzz
+@__label_5	|22,5,/tmp/w/testif.bzz
+	pushnil	|23,5,/tmp/w/testif.bzz
+	pushs 2	|23,5,/tmp/w/testif.bzz
+	gload	|23,5,/tmp/w/testif.bzz
+	pushs 4	|23,6,/tmp/w/testif.bzz
+	pushi 1	|24,0,/tmp/w/testif.bzz
+	callc	|24,0,/tmp/w/testif.bzz
+	pop	|24,0,/tmp/w/testif.bzz
+@__label_6	|26,0,/tmp/w/testif.bzz
+	pushi 3	|26,4,/tmp/w/testif.bzz
+	pushi 1	|26,6,/tmp/w/testif.bzz
+	sub	|26,8,/tmp/w/testif.bzz
+	pushi 6	|26,11,/tmp/w/testif.bzz
+	pushi 7	|26,13,/tmp/w/testif.bzz
+	mul	|26,14,/tmp/w/testif.bzz
+	neq	|26,14,/tmp/w/testif.bzz
+	jumpz @__label_7	|27,0,/tmp/w/testif.bzz
+	pushnil	|28,5,/tmp/w/testif.bzz
+	pushs 2	|28,5,/tmp/w/testif.bzz
+	gload	|28,5,/tmp/w/testif.bzz
+	pushs 5	|28,6,/tmp/w/testif.bzz
+	pushi 1	|29,0,/tmp/w/testif.bzz
+	callc	|29,0,/tmp/w/testif.bzz
+	pop	|29,0,/tmp/w/testif.bzz
+	jump @__label_8	|31,0,/tmp/w/testif.bzz
+@__label_7	|31,0,/tmp/w/testif.bzz
+	pushnil	|32,5,/tmp/w/testif.bzz
+	pushs 2	|32,5,/tmp/w/testif.bzz
+	gload	|32,5,/tmp/w/testif.bzz
+	pushs 4	|32,6,/tmp/w/testif.bzz
+	pushi 1	|33,0,/tmp/w/testif.bzz
+	callc	|33,0,/tmp/w/testif.bzz
+	pop	|33,0,/tmp/w/testif.bzz
+@__label_8	|36,0,/tmp/w/testif.bzz
+	pushi 3	|36,4,/tmp/w/testif.bzz
+	pushi 1	|36,6,/tmp/w/testif.bzz
+	sub	|36,8,/tmp/w/testif.bzz
+	pushi 6	|36,11,/tmp/w/testif.bzz
+	pushi 7	|36,13,/tmp/w/testif.bzz
+	mul	|36,14,/tmp/w/testif.bzz
+	neq	|36,14,/tmp/w/testif.bzz
+	jumpz @__label_9	|36,16,/tmp/w/testif.bzz
+	pushnil	|37,5,/tmp/w/testif.bzz
+	pushs 2	|37,5,/tmp/w/testif.bzz
+	gload	|37,5,/tmp/w/testif.bzz
+	pushs 5	|37,6,/tmp/w/testif.bzz
+	pushi 1	|38,0,/tmp/w/testif.bzz
+	callc	|38,0,/tmp/w/testif.bzz
+	pop	|38,0,/tmp/w/testif.bzz
+	jump @__label_10	|40,0,/tmp/w/testif.bzz
+@__label_9	|40,0,/tmp/w/testif.bzz
+	pushnil	|41,5,/tmp/w/testif.bzz
+	pushs 2	|41,5,/tmp/w/testif.bzz
+	gload	|41,5,/tmp/w/testif.bzz
+	pushs 4	|41,6,/tmp/w/testif.bzz
+	pushi 1	|42,0,/tmp/w/testif.bzz
+	callc	|42,0,/tmp/w/testif.bzz
+	pop	|42,0,/tmp/w/testif.bzz
+@__label_10	|44,0,/tmp/w/testif.bzz
+	pushs 6	|44,5,/tmp/w/testif.bzz
+	pushs 7	|44,13,/tmp/w/testif.bzz
+	eq	|44,18,/tmp/w/testif.bzz
+	jumpz @__label_11	|45,2,/tmp/w/testif.bzz
+	pushnil	|45,5,/tmp/w/testif.bzz
+	pushs 2	|45,5,/tmp/w/testif.bzz
+	gload	|45,5,/tmp/w/testif.bzz
+	pushs 8	|45,7,/tmp/w/testif.bzz
+	pushi 1	|47,0,/tmp/w/testif.bzz
+	callc	|47,0,/tmp/w/testif.bzz
+	pop	|47,0,/tmp/w/testif.bzz
+@__label_11	|47,0,/tmp/w/testif.bzz
+	pushs 9	|47,6,/tmp/w/testif.bzz
+	pushs 10	|47,8,/tmp/w/testif.bzz
+	gstore	|49,0,/tmp/w/testif.bzz
+	pushs 9	|49,10,/tmp/w/testif.bzz
+	gload	|49,10,/tmp/w/testif.bzz
+	pushs 11	|49,13,/tmp/w/testif.bzz
+	eq	|49,21,/tmp/w/testif.bzz
+	jumpz @__label_13	|49,23,/tmp/w/testif.bzz
+	pushnil	|50,5,/tmp/w/testif.bzz
+	pushs 2	|50,5,/tmp/w/testif.bzz
+	gload	|50,5,/tmp/w/testif.bzz
+	pushs 8	|50,6,/tmp/w/testif.bzz
+	pushi 1	|51,0,/tmp/w/testif.bzz
+	callc	|51,0,/tmp/w/testif.bzz
+	pop	|51,0,/tmp/w/testif.bzz
+	jump @__label_14	|51,7,/tmp/w/testif.bzz
+@__label_13	|51,7,/tmp/w/testif.bzz
+	pushnil	|52,5,/tmp/w/testif.bzz
+	pushs 2	|52,5,/tmp/w/testif.bzz
+	gload	|52,5,/tmp/w/testif.bzz
+	pushs 12	|52,6,/tmp/w/testif.bzz
+	pushi 1	|53,0,/tmp/w/testif.bzz
+	callc	|53,0,/tmp/w/testif.bzz
+	pop	|53,0,/tmp/w/testif.bzz
+@__label_14	|0,1,(null)
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)

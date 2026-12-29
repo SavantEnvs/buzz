@@ -1,0 +1,262 @@
+!18
+'t
+'x
+'y
+'z
+'log
+'size = 
+'size
+'foreach
+' 
+' -> 
+'f
+'tbl size = 
+'a
+'b
+'b.5
+'map
+'c
+'reduce
+
+	pushs 10
+	pushcn @__label_3
+	gstore
+	nop
+
+@__label_0
+	pushs 0	|1,2,/tmp/w/testtable.bzz
+	pusht	|1,5,/tmp/w/testtable.bzz
+	dup	|1,5,/tmp/w/testtable.bzz
+	pushs 1	|1,6,/tmp/w/testtable.bzz
+	pushi 1	|1,10,/tmp/w/testtable.bzz
+	tput	|1,11,/tmp/w/testtable.bzz
+	dup	|1,11,/tmp/w/testtable.bzz
+	pushs 2	|1,14,/tmp/w/testtable.bzz
+	pushi 2	|1,18,/tmp/w/testtable.bzz
+	tput	|1,19,/tmp/w/testtable.bzz
+	dup	|1,19,/tmp/w/testtable.bzz
+	pushs 3	|1,22,/tmp/w/testtable.bzz
+	pushi 3	|1,26,/tmp/w/testtable.bzz
+	tput	|1,27,/tmp/w/testtable.bzz
+	dup	|1,27,/tmp/w/testtable.bzz
+	pushi 7	|1,30,/tmp/w/testtable.bzz
+	pushi 6	|1,34,/tmp/w/testtable.bzz
+	tput	|1,35,/tmp/w/testtable.bzz
+	dup	|1,35,/tmp/w/testtable.bzz
+	pushf 3.5	|1,38,/tmp/w/testtable.bzz
+	pushi 9	|1,44,/tmp/w/testtable.bzz
+	tput	|1,45,/tmp/w/testtable.bzz
+	gstore	|6,0,/tmp/w/testtable.bzz
+	pushnil	|6,3,/tmp/w/testtable.bzz
+	pushs 4	|6,3,/tmp/w/testtable.bzz
+	gload	|6,3,/tmp/w/testtable.bzz
+	pushs 5	|6,4,/tmp/w/testtable.bzz
+	pushnil	|6,19,/tmp/w/testtable.bzz
+	pushs 6	|6,19,/tmp/w/testtable.bzz
+	gload	|6,19,/tmp/w/testtable.bzz
+	pushs 0	|6,21,/tmp/w/testtable.bzz
+	gload	|6,21,/tmp/w/testtable.bzz
+	pushi 1	|6,22,/tmp/w/testtable.bzz
+	callc	|6,22,/tmp/w/testtable.bzz
+	pushi 2	|7,0,/tmp/w/testtable.bzz
+	callc	|7,0,/tmp/w/testtable.bzz
+	pop	|7,0,/tmp/w/testtable.bzz
+	pushnil	|7,7,/tmp/w/testtable.bzz
+	pushs 7	|7,7,/tmp/w/testtable.bzz
+	gload	|7,7,/tmp/w/testtable.bzz
+	pushs 0	|7,9,/tmp/w/testtable.bzz
+	gload	|7,9,/tmp/w/testtable.bzz
+	pushl @__label_1	|7,11,/tmp/w/testtable.bzz
+	pushi 2	|11,0,/tmp/w/testtable.bzz
+	callc	|11,0,/tmp/w/testtable.bzz
+	pop	|11,0,/tmp/w/testtable.bzz
+	pushs 0	|11,1,/tmp/w/testtable.bzz
+	gload	|11,1,/tmp/w/testtable.bzz
+	pushs 2	|11,4,/tmp/w/testtable.bzz
+	pushnil	|11,6,/tmp/w/testtable.bzz
+	tput	|13,0,/tmp/w/testtable.bzz
+	pushnil	|13,3,/tmp/w/testtable.bzz
+	pushs 4	|13,3,/tmp/w/testtable.bzz
+	gload	|13,3,/tmp/w/testtable.bzz
+	pushs 5	|13,4,/tmp/w/testtable.bzz
+	pushnil	|13,19,/tmp/w/testtable.bzz
+	pushs 6	|13,19,/tmp/w/testtable.bzz
+	gload	|13,19,/tmp/w/testtable.bzz
+	pushs 0	|13,21,/tmp/w/testtable.bzz
+	gload	|13,21,/tmp/w/testtable.bzz
+	pushi 1	|13,22,/tmp/w/testtable.bzz
+	callc	|13,22,/tmp/w/testtable.bzz
+	pushi 2	|14,0,/tmp/w/testtable.bzz
+	callc	|14,0,/tmp/w/testtable.bzz
+	pop	|14,0,/tmp/w/testtable.bzz
+	pushnil	|14,7,/tmp/w/testtable.bzz
+	pushs 7	|14,7,/tmp/w/testtable.bzz
+	gload	|14,7,/tmp/w/testtable.bzz
+	pushs 0	|14,9,/tmp/w/testtable.bzz
+	gload	|14,9,/tmp/w/testtable.bzz
+	pushl @__label_2	|14,11,/tmp/w/testtable.bzz
+	pushi 2	|18,0,/tmp/w/testtable.bzz
+	callc	|18,0,/tmp/w/testtable.bzz
+	pop	|18,0,/tmp/w/testtable.bzz
+	pushnil	|25,1,/tmp/w/testtable.bzz
+	pushs 10	|25,1,/tmp/w/testtable.bzz
+	gload	|25,1,/tmp/w/testtable.bzz
+	pusht	|25,3,/tmp/w/testtable.bzz
+	dup	|25,3,/tmp/w/testtable.bzz
+	pushs 12	|25,4,/tmp/w/testtable.bzz
+	pushi 1	|25,8,/tmp/w/testtable.bzz
+	tput	|25,9,/tmp/w/testtable.bzz
+	dup	|25,9,/tmp/w/testtable.bzz
+	pushs 13	|25,12,/tmp/w/testtable.bzz
+	pushi 2	|25,16,/tmp/w/testtable.bzz
+	tput	|25,17,/tmp/w/testtable.bzz
+	dup	|25,17,/tmp/w/testtable.bzz
+	pushi 1	|25,20,/tmp/w/testtable.bzz
+	pushs 12	|25,24,/tmp/w/testtable.bzz
+	tput	|25,27,/tmp/w/testtable.bzz
+	dup	|25,27,/tmp/w/testtable.bzz
+	pushf 2.5	|25,30,/tmp/w/testtable.bzz
+	pushs 14	|25,36,/tmp/w/testtable.bzz
+	tput	|25,41,/tmp/w/testtable.bzz
+	pushi 1	|27,0,/tmp/w/testtable.bzz
+	callc	|27,0,/tmp/w/testtable.bzz
+	pop	|27,0,/tmp/w/testtable.bzz
+	pushnil	|27,1,/tmp/w/testtable.bzz
+	pushs 10	|27,1,/tmp/w/testtable.bzz
+	gload	|27,1,/tmp/w/testtable.bzz
+	pushnil	|27,5,/tmp/w/testtable.bzz
+	pushs 15	|27,5,/tmp/w/testtable.bzz
+	gload	|27,5,/tmp/w/testtable.bzz
+	pusht	|27,7,/tmp/w/testtable.bzz
+	dup	|27,7,/tmp/w/testtable.bzz
+	pushs 12	|27,8,/tmp/w/testtable.bzz
+	pushi 1	|27,12,/tmp/w/testtable.bzz
+	tput	|27,13,/tmp/w/testtable.bzz
+	dup	|27,13,/tmp/w/testtable.bzz
+	pushs 13	|27,16,/tmp/w/testtable.bzz
+	pushi 2	|27,20,/tmp/w/testtable.bzz
+	tput	|27,21,/tmp/w/testtable.bzz
+	pushl @__label_5	|28,4,/tmp/w/testtable.bzz
+	pushi 2	|30,6,/tmp/w/testtable.bzz
+	callc	|30,6,/tmp/w/testtable.bzz
+	pushi 1	|32,0,/tmp/w/testtable.bzz
+	callc	|32,0,/tmp/w/testtable.bzz
+	pop	|32,0,/tmp/w/testtable.bzz
+	pushs 0	|32,2,/tmp/w/testtable.bzz
+	pusht	|32,5,/tmp/w/testtable.bzz
+	dup	|32,5,/tmp/w/testtable.bzz
+	pushs 12	|32,6,/tmp/w/testtable.bzz
+	pushf 1.	|32,10,/tmp/w/testtable.bzz
+	tput	|32,12,/tmp/w/testtable.bzz
+	dup	|32,12,/tmp/w/testtable.bzz
+	pushs 13	|32,15,/tmp/w/testtable.bzz
+	pushf 4.	|32,19,/tmp/w/testtable.bzz
+	tput	|32,21,/tmp/w/testtable.bzz
+	dup	|32,21,/tmp/w/testtable.bzz
+	pushs 16	|32,24,/tmp/w/testtable.bzz
+	pushf 8.	|32,28,/tmp/w/testtable.bzz
+	tput	|32,30,/tmp/w/testtable.bzz
+	gstore	|33,0,/tmp/w/testtable.bzz
+	pushnil	|33,3,/tmp/w/testtable.bzz
+	pushs 4	|33,3,/tmp/w/testtable.bzz
+	gload	|33,3,/tmp/w/testtable.bzz
+	pushnil	|33,10,/tmp/w/testtable.bzz
+	pushs 17	|33,10,/tmp/w/testtable.bzz
+	gload	|33,10,/tmp/w/testtable.bzz
+	pushs 0	|33,12,/tmp/w/testtable.bzz
+	gload	|33,12,/tmp/w/testtable.bzz
+	pushl @__label_6	|33,14,/tmp/w/testtable.bzz
+	pushi 0	|33,46,/tmp/w/testtable.bzz
+	pushi 3	|33,49,/tmp/w/testtable.bzz
+	callc	|33,49,/tmp/w/testtable.bzz
+	pushnil	|33,55,/tmp/w/testtable.bzz
+	pushs 6	|33,55,/tmp/w/testtable.bzz
+	gload	|33,55,/tmp/w/testtable.bzz
+	pushs 0	|33,57,/tmp/w/testtable.bzz
+	gload	|33,57,/tmp/w/testtable.bzz
+	pushi 1	|33,58,/tmp/w/testtable.bzz
+	callc	|33,58,/tmp/w/testtable.bzz
+	div	|33,58,/tmp/w/testtable.bzz
+	pushi 1	|0,1,(null)
+	callc	|0,1,(null)
+	pop	|0,1,(null)
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	pushnil	|8,7,/tmp/w/testtable.bzz
+	pushs 4	|8,7,/tmp/w/testtable.bzz
+	gload	|8,7,/tmp/w/testtable.bzz
+	pushs 8	|8,8,/tmp/w/testtable.bzz
+	lload 1	|8,14,/tmp/w/testtable.bzz
+	pushs 9	|8,16,/tmp/w/testtable.bzz
+	lload 2	|8,25,/tmp/w/testtable.bzz
+	pushi 4	|9,2,/tmp/w/testtable.bzz
+	callc	|9,2,/tmp/w/testtable.bzz
+	pop	|9,2,/tmp/w/testtable.bzz
+	ret0	|9,3,/tmp/w/testtable.bzz
+
+@__label_2
+	pushnil	|15,7,/tmp/w/testtable.bzz
+	pushs 4	|15,7,/tmp/w/testtable.bzz
+	gload	|15,7,/tmp/w/testtable.bzz
+	pushs 8	|15,8,/tmp/w/testtable.bzz
+	lload 1	|15,14,/tmp/w/testtable.bzz
+	pushs 9	|15,16,/tmp/w/testtable.bzz
+	lload 2	|15,25,/tmp/w/testtable.bzz
+	pushi 4	|16,2,/tmp/w/testtable.bzz
+	callc	|16,2,/tmp/w/testtable.bzz
+	pop	|16,2,/tmp/w/testtable.bzz
+	ret0	|16,3,/tmp/w/testtable.bzz
+
+@__label_3
+	pushnil	|19,5,/tmp/w/testtable.bzz
+	pushs 4	|19,5,/tmp/w/testtable.bzz
+	gload	|19,5,/tmp/w/testtable.bzz
+	pushs 11	|19,6,/tmp/w/testtable.bzz
+	pushnil	|19,25,/tmp/w/testtable.bzz
+	pushs 6	|19,25,/tmp/w/testtable.bzz
+	gload	|19,25,/tmp/w/testtable.bzz
+	lload 1	|19,29,/tmp/w/testtable.bzz
+	pushi 1	|19,30,/tmp/w/testtable.bzz
+	callc	|19,30,/tmp/w/testtable.bzz
+	pushi 2	|20,2,/tmp/w/testtable.bzz
+	callc	|20,2,/tmp/w/testtable.bzz
+	pop	|20,2,/tmp/w/testtable.bzz
+	pushnil	|20,9,/tmp/w/testtable.bzz
+	pushs 7	|20,9,/tmp/w/testtable.bzz
+	gload	|20,9,/tmp/w/testtable.bzz
+	lload 1	|20,13,/tmp/w/testtable.bzz
+	pushl @__label_4	|20,15,/tmp/w/testtable.bzz
+	pushi 2	|23,0,/tmp/w/testtable.bzz
+	callc	|23,0,/tmp/w/testtable.bzz
+	pop	|23,0,/tmp/w/testtable.bzz
+	ret0	|25,0,/tmp/w/testtable.bzz
+
+@__label_4
+	pushnil	|21,9,/tmp/w/testtable.bzz
+	pushs 4	|21,9,/tmp/w/testtable.bzz
+	gload	|21,9,/tmp/w/testtable.bzz
+	pushs 8	|21,10,/tmp/w/testtable.bzz
+	lload 2	|21,16,/tmp/w/testtable.bzz
+	pushs 9	|21,18,/tmp/w/testtable.bzz
+	lload 3	|21,27,/tmp/w/testtable.bzz
+	pushi 4	|22,4,/tmp/w/testtable.bzz
+	callc	|22,4,/tmp/w/testtable.bzz
+	pop	|22,4,/tmp/w/testtable.bzz
+	ret0	|22,5,/tmp/w/testtable.bzz
+
+@__label_5
+	lload 2	|29,15,/tmp/w/testtable.bzz
+	pushi 100	|29,17,/tmp/w/testtable.bzz
+	add	|30,4,/tmp/w/testtable.bzz
+	ret1	|30,4,/tmp/w/testtable.bzz
+	ret0	|30,5,/tmp/w/testtable.bzz
+
+@__label_6
+	lload 2	|33,40,/tmp/w/testtable.bzz
+	lload 3	|33,43,/tmp/w/testtable.bzz
+	add	|33,43,/tmp/w/testtable.bzz
+	ret1	|33,43,/tmp/w/testtable.bzz
+	ret0	|33,44,/tmp/w/testtable.bzz

@@ -1,0 +1,295 @@
+!27
+'robots
+'s
+'t
+'init
+'stigmergy
+'create
+'onconflict
+'log
+'fb 
+'id
+': conflict on vstig[
+']: r
+'robot
+' / r
+'onconflictlost
+': lost conflict on vstig[
+']
+'step
+'put
+'foreach
+'F fb 
+': vstig[
+'] = 
+', robot = 
+'i
+'W fb 
+'get
+
+	pushs 3
+	pushcn @__label_1
+	gstore
+	pushs 17
+	pushcn @__label_6
+	gstore
+	nop
+
+@__label_0
+	pushs 0	|4,4,/tmp/w/teststigmergy.bzz
+	pushnil	|5,0,/tmp/w/teststigmergy.bzz
+	gstore	|5,0,/tmp/w/teststigmergy.bzz
+	pushs 1	|5,4,/tmp/w/teststigmergy.bzz
+	pushnil	|6,0,/tmp/w/teststigmergy.bzz
+	gstore	|6,0,/tmp/w/teststigmergy.bzz
+	pushs 2	|6,4,/tmp/w/teststigmergy.bzz
+	pushnil	|11,0,/tmp/w/teststigmergy.bzz
+	gstore	|11,0,/tmp/w/teststigmergy.bzz
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	pushs 0	|12,9,/tmp/w/teststigmergy.bzz
+	pushi 3	|12,11,/tmp/w/teststigmergy.bzz
+	gstore	|13,2,/tmp/w/teststigmergy.bzz
+	pushs 1	|13,4,/tmp/w/teststigmergy.bzz
+	pushs 4	|13,15,/tmp/w/teststigmergy.bzz
+	gload	|13,15,/tmp/w/teststigmergy.bzz
+	dup	|13,22,/tmp/w/teststigmergy.bzz
+	pushs 5	|13,22,/tmp/w/teststigmergy.bzz
+	tget	|13,22,/tmp/w/teststigmergy.bzz
+	pushi 1	|13,23,/tmp/w/teststigmergy.bzz
+	pushi 1	|14,2,/tmp/w/teststigmergy.bzz
+	callc	|14,2,/tmp/w/teststigmergy.bzz
+	gstore	|14,2,/tmp/w/teststigmergy.bzz
+	pushs 1	|14,3,/tmp/w/teststigmergy.bzz
+	gload	|14,3,/tmp/w/teststigmergy.bzz
+	dup	|14,14,/tmp/w/teststigmergy.bzz
+	pushs 6	|14,14,/tmp/w/teststigmergy.bzz
+	tget	|14,14,/tmp/w/teststigmergy.bzz
+	pushl @__label_2	|14,15,/tmp/w/teststigmergy.bzz
+	pushi 1	|19,2,/tmp/w/teststigmergy.bzz
+	callc	|19,2,/tmp/w/teststigmergy.bzz
+	pop	|19,2,/tmp/w/teststigmergy.bzz
+	pushs 1	|19,3,/tmp/w/teststigmergy.bzz
+	gload	|19,3,/tmp/w/teststigmergy.bzz
+	dup	|19,18,/tmp/w/teststigmergy.bzz
+	pushs 14	|19,18,/tmp/w/teststigmergy.bzz
+	tget	|19,18,/tmp/w/teststigmergy.bzz
+	pushl @__label_5	|19,19,/tmp/w/teststigmergy.bzz
+	pushi 1	|22,2,/tmp/w/teststigmergy.bzz
+	callc	|22,2,/tmp/w/teststigmergy.bzz
+	pop	|22,2,/tmp/w/teststigmergy.bzz
+	pushs 2	|22,4,/tmp/w/teststigmergy.bzz
+	pushi 0	|22,6,/tmp/w/teststigmergy.bzz
+	gstore	|23,2,/tmp/w/teststigmergy.bzz
+	ret0	|24,0,/tmp/w/teststigmergy.bzz
+	ret0	|29,0,/tmp/w/teststigmergy.bzz
+
+@__label_2
+	pushnil	|15,9,/tmp/w/teststigmergy.bzz
+	pushs 7	|15,9,/tmp/w/teststigmergy.bzz
+	gload	|15,9,/tmp/w/teststigmergy.bzz
+	pushs 8	|15,10,/tmp/w/teststigmergy.bzz
+	pushs 9	|15,19,/tmp/w/teststigmergy.bzz
+	gload	|15,19,/tmp/w/teststigmergy.bzz
+	pushs 10	|15,21,/tmp/w/teststigmergy.bzz
+	lload 1	|15,46,/tmp/w/teststigmergy.bzz
+	pushs 11	|15,48,/tmp/w/teststigmergy.bzz
+	lload 2	|15,57,/tmp/w/teststigmergy.bzz
+	pushs 12	|15,63,/tmp/w/teststigmergy.bzz
+	tget	|15,63,/tmp/w/teststigmergy.bzz
+	pushs 13	|15,65,/tmp/w/teststigmergy.bzz
+	lload 3	|15,74,/tmp/w/teststigmergy.bzz
+	pushs 12	|15,80,/tmp/w/teststigmergy.bzz
+	tget	|15,80,/tmp/w/teststigmergy.bzz
+	pushi 8	|16,6,/tmp/w/teststigmergy.bzz
+	callc	|16,6,/tmp/w/teststigmergy.bzz
+	pop	|16,6,/tmp/w/teststigmergy.bzz
+	lload 2	|16,10,/tmp/w/teststigmergy.bzz
+	pushs 12	|16,17,/tmp/w/teststigmergy.bzz
+	tget	|16,17,/tmp/w/teststigmergy.bzz
+	lload 3	|16,20,/tmp/w/teststigmergy.bzz
+	pushs 12	|16,26,/tmp/w/teststigmergy.bzz
+	tget	|16,26,/tmp/w/teststigmergy.bzz
+	gt	|16,26,/tmp/w/teststigmergy.bzz
+	jumpz @__label_3	|16,28,/tmp/w/teststigmergy.bzz
+	lload 2	|16,39,/tmp/w/teststigmergy.bzz
+	ret1	|16,39,/tmp/w/teststigmergy.bzz
+	jump @__label_4	|17,28,/tmp/w/teststigmergy.bzz
+@__label_3	|17,28,/tmp/w/teststigmergy.bzz
+	lload 3	|17,39,/tmp/w/teststigmergy.bzz
+	ret1	|17,39,/tmp/w/teststigmergy.bzz
+@__label_4	|18,4,/tmp/w/teststigmergy.bzz
+	ret0	|18,5,/tmp/w/teststigmergy.bzz
+
+@__label_5
+	pushnil	|20,9,/tmp/w/teststigmergy.bzz
+	pushs 7	|20,9,/tmp/w/teststigmergy.bzz
+	gload	|20,9,/tmp/w/teststigmergy.bzz
+	pushs 8	|20,10,/tmp/w/teststigmergy.bzz
+	pushs 9	|20,19,/tmp/w/teststigmergy.bzz
+	gload	|20,19,/tmp/w/teststigmergy.bzz
+	pushs 15	|20,21,/tmp/w/teststigmergy.bzz
+	lload 1	|20,51,/tmp/w/teststigmergy.bzz
+	pushs 16	|20,53,/tmp/w/teststigmergy.bzz
+	pushi 5	|21,4,/tmp/w/teststigmergy.bzz
+	callc	|21,4,/tmp/w/teststigmergy.bzz
+	pop	|21,4,/tmp/w/teststigmergy.bzz
+	ret0	|21,5,/tmp/w/teststigmergy.bzz
+
+@__label_6
+	pushs 2	|31,4,/tmp/w/teststigmergy.bzz
+	pushs 2	|31,8,/tmp/w/teststigmergy.bzz
+	gload	|31,8,/tmp/w/teststigmergy.bzz
+	pushi 1	|31,10,/tmp/w/teststigmergy.bzz
+	add	|32,2,/tmp/w/teststigmergy.bzz
+	gstore	|32,2,/tmp/w/teststigmergy.bzz
+	pushs 2	|32,7,/tmp/w/teststigmergy.bzz
+	gload	|32,7,/tmp/w/teststigmergy.bzz
+	pushi 10	|32,9,/tmp/w/teststigmergy.bzz
+	lt	|32,11,/tmp/w/teststigmergy.bzz
+	jumpz @__label_7	|32,13,/tmp/w/teststigmergy.bzz
+	pushs 1	|34,5,/tmp/w/teststigmergy.bzz
+	gload	|34,5,/tmp/w/teststigmergy.bzz
+	dup	|34,9,/tmp/w/teststigmergy.bzz
+	pushs 18	|34,9,/tmp/w/teststigmergy.bzz
+	tget	|34,9,/tmp/w/teststigmergy.bzz
+	pushs 9	|34,12,/tmp/w/teststigmergy.bzz
+	gload	|34,12,/tmp/w/teststigmergy.bzz
+	pushs 2	|34,15,/tmp/w/teststigmergy.bzz
+	gload	|34,15,/tmp/w/teststigmergy.bzz
+	pushi 2	|36,4,/tmp/w/teststigmergy.bzz
+	callc	|36,4,/tmp/w/teststigmergy.bzz
+	pop	|36,4,/tmp/w/teststigmergy.bzz
+	pushs 1	|36,5,/tmp/w/teststigmergy.bzz
+	gload	|36,5,/tmp/w/teststigmergy.bzz
+	dup	|36,13,/tmp/w/teststigmergy.bzz
+	pushs 19	|36,13,/tmp/w/teststigmergy.bzz
+	tget	|36,13,/tmp/w/teststigmergy.bzz
+	pushl @__label_9	|36,14,/tmp/w/teststigmergy.bzz
+	pushi 1	|40,4,/tmp/w/teststigmergy.bzz
+	callc	|40,4,/tmp/w/teststigmergy.bzz
+	pop	|40,4,/tmp/w/teststigmergy.bzz
+	pushs 24	|40,6,/tmp/w/teststigmergy.bzz
+	pushi 0	|40,8,/tmp/w/teststigmergy.bzz
+	gstore	|41,4,/tmp/w/teststigmergy.bzz
+@__label_10	|41,10,/tmp/w/teststigmergy.bzz
+	pushs 24	|41,12,/tmp/w/teststigmergy.bzz
+	gload	|41,12,/tmp/w/teststigmergy.bzz
+	pushs 0	|41,20,/tmp/w/teststigmergy.bzz
+	gload	|41,20,/tmp/w/teststigmergy.bzz
+	lt	|41,20,/tmp/w/teststigmergy.bzz
+	jumpz @__label_11	|41,22,/tmp/w/teststigmergy.bzz
+	pushnil	|42,9,/tmp/w/teststigmergy.bzz
+	pushs 7	|42,9,/tmp/w/teststigmergy.bzz
+	gload	|42,9,/tmp/w/teststigmergy.bzz
+	pushs 25	|42,10,/tmp/w/teststigmergy.bzz
+	pushs 9	|42,21,/tmp/w/teststigmergy.bzz
+	gload	|42,21,/tmp/w/teststigmergy.bzz
+	pushs 21	|42,23,/tmp/w/teststigmergy.bzz
+	pushs 24	|42,36,/tmp/w/teststigmergy.bzz
+	gload	|42,36,/tmp/w/teststigmergy.bzz
+	pushs 22	|42,38,/tmp/w/teststigmergy.bzz
+	pushs 1	|42,47,/tmp/w/teststigmergy.bzz
+	gload	|42,47,/tmp/w/teststigmergy.bzz
+	dup	|42,51,/tmp/w/teststigmergy.bzz
+	pushs 26	|42,51,/tmp/w/teststigmergy.bzz
+	tget	|42,51,/tmp/w/teststigmergy.bzz
+	pushs 24	|42,53,/tmp/w/teststigmergy.bzz
+	gload	|42,53,/tmp/w/teststigmergy.bzz
+	pushi 1	|42,54,/tmp/w/teststigmergy.bzz
+	callc	|42,54,/tmp/w/teststigmergy.bzz
+	pushi 6	|43,6,/tmp/w/teststigmergy.bzz
+	callc	|43,6,/tmp/w/teststigmergy.bzz
+	pop	|43,6,/tmp/w/teststigmergy.bzz
+	pushs 24	|43,8,/tmp/w/teststigmergy.bzz
+	pushs 24	|43,12,/tmp/w/teststigmergy.bzz
+	gload	|43,12,/tmp/w/teststigmergy.bzz
+	pushi 1	|43,14,/tmp/w/teststigmergy.bzz
+	add	|44,4,/tmp/w/teststigmergy.bzz
+	gstore	|44,4,/tmp/w/teststigmergy.bzz
+	jump @__label_10	|45,4,/tmp/w/teststigmergy.bzz
+@__label_11	|45,4,/tmp/w/teststigmergy.bzz
+	pushnil	|45,7,/tmp/w/teststigmergy.bzz
+	pushs 7	|45,7,/tmp/w/teststigmergy.bzz
+	gload	|45,7,/tmp/w/teststigmergy.bzz
+	pushi 0	|46,2,/tmp/w/teststigmergy.bzz
+	callc	|46,2,/tmp/w/teststigmergy.bzz
+	pop	|46,2,/tmp/w/teststigmergy.bzz
+	jump @__label_8	|47,7,/tmp/w/teststigmergy.bzz
+@__label_7	|47,7,/tmp/w/teststigmergy.bzz
+	pushs 2	|48,9,/tmp/w/teststigmergy.bzz
+	gload	|48,9,/tmp/w/teststigmergy.bzz
+	pushi 100	|48,12,/tmp/w/teststigmergy.bzz
+	eq	|48,15,/tmp/w/teststigmergy.bzz
+	jumpz @__label_12	|48,17,/tmp/w/teststigmergy.bzz
+	pushs 24	|50,8,/tmp/w/teststigmergy.bzz
+	pushi 0	|50,10,/tmp/w/teststigmergy.bzz
+	gstore	|51,6,/tmp/w/teststigmergy.bzz
+@__label_14	|51,12,/tmp/w/teststigmergy.bzz
+	pushs 24	|51,14,/tmp/w/teststigmergy.bzz
+	gload	|51,14,/tmp/w/teststigmergy.bzz
+	pushs 0	|51,22,/tmp/w/teststigmergy.bzz
+	gload	|51,22,/tmp/w/teststigmergy.bzz
+	lt	|51,22,/tmp/w/teststigmergy.bzz
+	jumpz @__label_15	|51,24,/tmp/w/teststigmergy.bzz
+	pushnil	|52,11,/tmp/w/teststigmergy.bzz
+	pushs 7	|52,11,/tmp/w/teststigmergy.bzz
+	gload	|52,11,/tmp/w/teststigmergy.bzz
+	pushs 25	|52,12,/tmp/w/teststigmergy.bzz
+	pushs 9	|52,23,/tmp/w/teststigmergy.bzz
+	gload	|52,23,/tmp/w/teststigmergy.bzz
+	pushs 21	|52,25,/tmp/w/teststigmergy.bzz
+	pushs 24	|52,38,/tmp/w/teststigmergy.bzz
+	gload	|52,38,/tmp/w/teststigmergy.bzz
+	pushs 22	|52,40,/tmp/w/teststigmergy.bzz
+	pushs 1	|52,49,/tmp/w/teststigmergy.bzz
+	gload	|52,49,/tmp/w/teststigmergy.bzz
+	dup	|52,53,/tmp/w/teststigmergy.bzz
+	pushs 26	|52,53,/tmp/w/teststigmergy.bzz
+	tget	|52,53,/tmp/w/teststigmergy.bzz
+	pushs 24	|52,55,/tmp/w/teststigmergy.bzz
+	gload	|52,55,/tmp/w/teststigmergy.bzz
+	pushi 1	|52,56,/tmp/w/teststigmergy.bzz
+	callc	|52,56,/tmp/w/teststigmergy.bzz
+	pushi 6	|53,8,/tmp/w/teststigmergy.bzz
+	callc	|53,8,/tmp/w/teststigmergy.bzz
+	pop	|53,8,/tmp/w/teststigmergy.bzz
+	pushs 24	|53,10,/tmp/w/teststigmergy.bzz
+	pushs 24	|53,14,/tmp/w/teststigmergy.bzz
+	gload	|53,14,/tmp/w/teststigmergy.bzz
+	pushi 1	|53,16,/tmp/w/teststigmergy.bzz
+	add	|54,6,/tmp/w/teststigmergy.bzz
+	gstore	|54,6,/tmp/w/teststigmergy.bzz
+	jump @__label_14	|55,6,/tmp/w/teststigmergy.bzz
+@__label_15	|55,6,/tmp/w/teststigmergy.bzz
+	pushnil	|55,9,/tmp/w/teststigmergy.bzz
+	pushs 7	|55,9,/tmp/w/teststigmergy.bzz
+	gload	|55,9,/tmp/w/teststigmergy.bzz
+	pushi 0	|56,4,/tmp/w/teststigmergy.bzz
+	callc	|56,4,/tmp/w/teststigmergy.bzz
+	pop	|56,4,/tmp/w/teststigmergy.bzz
+@__label_12	|57,2,/tmp/w/teststigmergy.bzz
+@__label_8	|58,2,/tmp/w/teststigmergy.bzz
+	ret0	|59,0,/tmp/w/teststigmergy.bzz
+	ret0	|0,1,(null)
+
+@__label_9
+	pushnil	|37,9,/tmp/w/teststigmergy.bzz
+	pushs 7	|37,9,/tmp/w/teststigmergy.bzz
+	gload	|37,9,/tmp/w/teststigmergy.bzz
+	pushs 20	|37,10,/tmp/w/teststigmergy.bzz
+	pushs 9	|37,21,/tmp/w/teststigmergy.bzz
+	gload	|37,21,/tmp/w/teststigmergy.bzz
+	pushs 21	|37,23,/tmp/w/teststigmergy.bzz
+	lload 1	|37,38,/tmp/w/teststigmergy.bzz
+	pushs 22	|37,40,/tmp/w/teststigmergy.bzz
+	lload 2	|37,53,/tmp/w/teststigmergy.bzz
+	pushs 23	|37,55,/tmp/w/teststigmergy.bzz
+	lload 3	|37,74,/tmp/w/teststigmergy.bzz
+	pushi 8	|38,4,/tmp/w/teststigmergy.bzz
+	callc	|38,4,/tmp/w/teststigmergy.bzz
+	pop	|38,4,/tmp/w/teststigmergy.bzz
+	ret0	|38,5,/tmp/w/teststigmergy.bzz

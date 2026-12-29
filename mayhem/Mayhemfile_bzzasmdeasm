@@ -1,0 +1,9 @@
+project: savantenvs/buzz
+target: bzzasmdeasm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bzzasmdeasm/testsuite
+cmds:
+  - cmd: /mayhem/bzzasmdeasm
+    libfuzzer: true
+    timeout: 10

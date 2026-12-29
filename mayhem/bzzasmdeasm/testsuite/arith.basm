@@ -1,0 +1,105 @@
+!9
+'log
+'sum=
+'div=
+'fdiv=
+'mod=
+'neg=
+'cmp=
+' 
+'bool=
+
+	nop
+
+@__label_0
+	pushnil	|1,3,/tmp/w/arith.bzz
+	pushs 0	|1,3,/tmp/w/arith.bzz
+	gload	|1,3,/tmp/w/arith.bzz
+	pushs 1	|1,4,/tmp/w/arith.bzz
+	pushi 2	|1,12,/tmp/w/arith.bzz
+	pushi 3	|1,16,/tmp/w/arith.bzz
+	pushi 4	|1,20,/tmp/w/arith.bzz
+	mul	|1,21,/tmp/w/arith.bzz
+	add	|1,21,/tmp/w/arith.bzz
+	pushi 2	|2,0,/tmp/w/arith.bzz
+	callc	|2,0,/tmp/w/arith.bzz
+	pop	|2,0,/tmp/w/arith.bzz
+	pushnil	|2,3,/tmp/w/arith.bzz
+	pushs 0	|2,3,/tmp/w/arith.bzz
+	gload	|2,3,/tmp/w/arith.bzz
+	pushs 2	|2,4,/tmp/w/arith.bzz
+	pushi 7	|2,12,/tmp/w/arith.bzz
+	pushi 2	|2,16,/tmp/w/arith.bzz
+	div	|2,17,/tmp/w/arith.bzz
+	pushi 2	|3,0,/tmp/w/arith.bzz
+	callc	|3,0,/tmp/w/arith.bzz
+	pop	|3,0,/tmp/w/arith.bzz
+	pushnil	|3,3,/tmp/w/arith.bzz
+	pushs 0	|3,3,/tmp/w/arith.bzz
+	gload	|3,3,/tmp/w/arith.bzz
+	pushs 3	|3,4,/tmp/w/arith.bzz
+	pushf 7.0	|3,13,/tmp/w/arith.bzz
+	pushf 2.0	|3,19,/tmp/w/arith.bzz
+	div	|3,22,/tmp/w/arith.bzz
+	pushi 2	|4,0,/tmp/w/arith.bzz
+	callc	|4,0,/tmp/w/arith.bzz
+	pop	|4,0,/tmp/w/arith.bzz
+	pushnil	|4,3,/tmp/w/arith.bzz
+	pushs 0	|4,3,/tmp/w/arith.bzz
+	gload	|4,3,/tmp/w/arith.bzz
+	pushs 4	|4,4,/tmp/w/arith.bzz
+	pushi 17	|4,12,/tmp/w/arith.bzz
+	pushi 5	|4,17,/tmp/w/arith.bzz
+	mod	|4,18,/tmp/w/arith.bzz
+	pushi 2	|5,0,/tmp/w/arith.bzz
+	callc	|5,0,/tmp/w/arith.bzz
+	pop	|5,0,/tmp/w/arith.bzz
+	pushnil	|5,3,/tmp/w/arith.bzz
+	pushs 0	|5,3,/tmp/w/arith.bzz
+	gload	|5,3,/tmp/w/arith.bzz
+	pushs 5	|5,4,/tmp/w/arith.bzz
+	pushi 3	|5,14,/tmp/w/arith.bzz
+	pushi 10	|5,18,/tmp/w/arith.bzz
+	sub	|5,20,/tmp/w/arith.bzz
+	unm	|5,21,/tmp/w/arith.bzz
+	pushi 2	|6,0,/tmp/w/arith.bzz
+	callc	|6,0,/tmp/w/arith.bzz
+	pop	|6,0,/tmp/w/arith.bzz
+	pushnil	|6,3,/tmp/w/arith.bzz
+	pushs 0	|6,3,/tmp/w/arith.bzz
+	gload	|6,3,/tmp/w/arith.bzz
+	pushs 6	|6,4,/tmp/w/arith.bzz
+	pushi 3	|6,12,/tmp/w/arith.bzz
+	pushi 4	|6,16,/tmp/w/arith.bzz
+	lt	|6,17,/tmp/w/arith.bzz
+	pushs 7	|6,19,/tmp/w/arith.bzz
+	pushi 3	|6,24,/tmp/w/arith.bzz
+	pushi 4	|6,29,/tmp/w/arith.bzz
+	gte	|6,30,/tmp/w/arith.bzz
+	pushs 7	|6,32,/tmp/w/arith.bzz
+	pushi 5	|6,37,/tmp/w/arith.bzz
+	pushi 5	|6,42,/tmp/w/arith.bzz
+	eq	|6,43,/tmp/w/arith.bzz
+	pushi 6	|7,0,/tmp/w/arith.bzz
+	callc	|7,0,/tmp/w/arith.bzz
+	pop	|7,0,/tmp/w/arith.bzz
+	pushnil	|7,3,/tmp/w/arith.bzz
+	pushs 0	|7,3,/tmp/w/arith.bzz
+	gload	|7,3,/tmp/w/arith.bzz
+	pushs 8	|7,4,/tmp/w/arith.bzz
+	pushi 1	|7,13,/tmp/w/arith.bzz
+	pushi 0	|7,19,/tmp/w/arith.bzz
+	land	|7,20,/tmp/w/arith.bzz
+	pushs 7	|7,22,/tmp/w/arith.bzz
+	pushi 1	|7,27,/tmp/w/arith.bzz
+	pushi 0	|7,32,/tmp/w/arith.bzz
+	lor	|7,33,/tmp/w/arith.bzz
+	pushs 7	|7,35,/tmp/w/arith.bzz
+	pushi 1	|7,44,/tmp/w/arith.bzz
+	lnot	|7,45,/tmp/w/arith.bzz
+	pushi 6	|0,1,(null)
+	callc	|0,1,(null)
+	pop	|0,1,(null)
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)

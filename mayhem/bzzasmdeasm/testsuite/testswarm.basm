@@ -1,0 +1,238 @@
+!22
+'members
+'log
+'fb 
+'id
+': MEMBER of 
+'swarm
+'nonmembers
+': NONMEMBER of 
+'init
+'s1
+'create
+'select
+'o1
+'others
+'s2
+'o2
+'step
+'s1.id = 
+'o1.id = 
+'s2.id = 
+'o2.id = 
+'exec
+
+	pushs 0
+	pushcn @__label_1
+	gstore
+	pushs 6
+	pushcn @__label_2
+	gstore
+	pushs 8
+	pushcn @__label_3
+	gstore
+	pushs 16
+	pushcn @__label_4
+	gstore
+	nop
+
+@__label_0
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	pushnil	|2,5,/tmp/w/testswarm.bzz
+	pushs 1	|2,5,/tmp/w/testswarm.bzz
+	gload	|2,5,/tmp/w/testswarm.bzz
+	pushs 2	|2,6,/tmp/w/testswarm.bzz
+	pushs 3	|2,15,/tmp/w/testswarm.bzz
+	gload	|2,15,/tmp/w/testswarm.bzz
+	pushs 4	|2,17,/tmp/w/testswarm.bzz
+	pushs 5	|2,38,/tmp/w/testswarm.bzz
+	gload	|2,38,/tmp/w/testswarm.bzz
+	dup	|2,41,/tmp/w/testswarm.bzz
+	pushs 3	|2,41,/tmp/w/testswarm.bzz
+	tget	|2,41,/tmp/w/testswarm.bzz
+	pushi 0	|2,43,/tmp/w/testswarm.bzz
+	callc	|2,43,/tmp/w/testswarm.bzz
+	pushi 4	|3,0,/tmp/w/testswarm.bzz
+	callc	|3,0,/tmp/w/testswarm.bzz
+	pop	|3,0,/tmp/w/testswarm.bzz
+	ret0	|5,0,/tmp/w/testswarm.bzz
+
+@__label_2
+	pushnil	|6,5,/tmp/w/testswarm.bzz
+	pushs 1	|6,5,/tmp/w/testswarm.bzz
+	gload	|6,5,/tmp/w/testswarm.bzz
+	pushs 2	|6,6,/tmp/w/testswarm.bzz
+	pushs 3	|6,15,/tmp/w/testswarm.bzz
+	gload	|6,15,/tmp/w/testswarm.bzz
+	pushs 7	|6,17,/tmp/w/testswarm.bzz
+	pushs 5	|6,41,/tmp/w/testswarm.bzz
+	gload	|6,41,/tmp/w/testswarm.bzz
+	dup	|6,44,/tmp/w/testswarm.bzz
+	pushs 3	|6,44,/tmp/w/testswarm.bzz
+	tget	|6,44,/tmp/w/testswarm.bzz
+	pushi 0	|6,46,/tmp/w/testswarm.bzz
+	callc	|6,46,/tmp/w/testswarm.bzz
+	pushi 4	|7,0,/tmp/w/testswarm.bzz
+	callc	|7,0,/tmp/w/testswarm.bzz
+	pop	|7,0,/tmp/w/testswarm.bzz
+	ret0	|9,0,/tmp/w/testswarm.bzz
+
+@__label_3
+	pushs 9	|10,5,/tmp/w/testswarm.bzz
+	pushs 5	|10,12,/tmp/w/testswarm.bzz
+	gload	|10,12,/tmp/w/testswarm.bzz
+	dup	|10,19,/tmp/w/testswarm.bzz
+	pushs 10	|10,19,/tmp/w/testswarm.bzz
+	tget	|10,19,/tmp/w/testswarm.bzz
+	pushi 1	|10,20,/tmp/w/testswarm.bzz
+	pushi 1	|11,2,/tmp/w/testswarm.bzz
+	callc	|11,2,/tmp/w/testswarm.bzz
+	gstore	|11,2,/tmp/w/testswarm.bzz
+	pushs 9	|11,4,/tmp/w/testswarm.bzz
+	gload	|11,4,/tmp/w/testswarm.bzz
+	dup	|11,11,/tmp/w/testswarm.bzz
+	pushs 11	|11,11,/tmp/w/testswarm.bzz
+	tget	|11,11,/tmp/w/testswarm.bzz
+	pushs 3	|11,15,/tmp/w/testswarm.bzz
+	gload	|11,15,/tmp/w/testswarm.bzz
+	pushi 2	|11,17,/tmp/w/testswarm.bzz
+	mod	|11,19,/tmp/w/testswarm.bzz
+	pushi 0	|11,22,/tmp/w/testswarm.bzz
+	eq	|11,23,/tmp/w/testswarm.bzz
+	pushi 1	|12,2,/tmp/w/testswarm.bzz
+	callc	|12,2,/tmp/w/testswarm.bzz
+	pop	|12,2,/tmp/w/testswarm.bzz
+	pushs 12	|12,5,/tmp/w/testswarm.bzz
+	pushs 9	|12,9,/tmp/w/testswarm.bzz
+	gload	|12,9,/tmp/w/testswarm.bzz
+	dup	|12,16,/tmp/w/testswarm.bzz
+	pushs 13	|12,16,/tmp/w/testswarm.bzz
+	tget	|12,16,/tmp/w/testswarm.bzz
+	pushi 2	|12,17,/tmp/w/testswarm.bzz
+	pushi 1	|13,2,/tmp/w/testswarm.bzz
+	callc	|13,2,/tmp/w/testswarm.bzz
+	gstore	|13,2,/tmp/w/testswarm.bzz
+	pushs 14	|13,5,/tmp/w/testswarm.bzz
+	pushs 5	|13,12,/tmp/w/testswarm.bzz
+	gload	|13,12,/tmp/w/testswarm.bzz
+	dup	|13,19,/tmp/w/testswarm.bzz
+	pushs 10	|13,19,/tmp/w/testswarm.bzz
+	tget	|13,19,/tmp/w/testswarm.bzz
+	pushi 3	|13,20,/tmp/w/testswarm.bzz
+	pushi 1	|14,2,/tmp/w/testswarm.bzz
+	callc	|14,2,/tmp/w/testswarm.bzz
+	gstore	|14,2,/tmp/w/testswarm.bzz
+	pushs 14	|14,4,/tmp/w/testswarm.bzz
+	gload	|14,4,/tmp/w/testswarm.bzz
+	dup	|14,11,/tmp/w/testswarm.bzz
+	pushs 11	|14,11,/tmp/w/testswarm.bzz
+	tget	|14,11,/tmp/w/testswarm.bzz
+	pushs 3	|14,15,/tmp/w/testswarm.bzz
+	gload	|14,15,/tmp/w/testswarm.bzz
+	pushi 5	|14,17,/tmp/w/testswarm.bzz
+	lt	|14,18,/tmp/w/testswarm.bzz
+	pushi 1	|15,2,/tmp/w/testswarm.bzz
+	callc	|15,2,/tmp/w/testswarm.bzz
+	pop	|15,2,/tmp/w/testswarm.bzz
+	pushs 15	|15,5,/tmp/w/testswarm.bzz
+	pushs 14	|15,9,/tmp/w/testswarm.bzz
+	gload	|15,9,/tmp/w/testswarm.bzz
+	dup	|15,16,/tmp/w/testswarm.bzz
+	pushs 13	|15,16,/tmp/w/testswarm.bzz
+	tget	|15,16,/tmp/w/testswarm.bzz
+	pushi 4	|15,17,/tmp/w/testswarm.bzz
+	pushi 1	|16,0,/tmp/w/testswarm.bzz
+	callc	|16,0,/tmp/w/testswarm.bzz
+	gstore	|16,0,/tmp/w/testswarm.bzz
+	ret0	|18,0,/tmp/w/testswarm.bzz
+
+@__label_4
+	pushnil	|19,5,/tmp/w/testswarm.bzz
+	pushs 1	|19,5,/tmp/w/testswarm.bzz
+	gload	|19,5,/tmp/w/testswarm.bzz
+	pushs 17	|19,6,/tmp/w/testswarm.bzz
+	pushs 9	|19,20,/tmp/w/testswarm.bzz
+	gload	|19,20,/tmp/w/testswarm.bzz
+	pushs 3	|19,23,/tmp/w/testswarm.bzz
+	tget	|19,23,/tmp/w/testswarm.bzz
+	pushi 2	|20,2,/tmp/w/testswarm.bzz
+	callc	|20,2,/tmp/w/testswarm.bzz
+	pop	|20,2,/tmp/w/testswarm.bzz
+	pushnil	|20,5,/tmp/w/testswarm.bzz
+	pushs 1	|20,5,/tmp/w/testswarm.bzz
+	gload	|20,5,/tmp/w/testswarm.bzz
+	pushs 18	|20,6,/tmp/w/testswarm.bzz
+	pushs 12	|20,20,/tmp/w/testswarm.bzz
+	gload	|20,20,/tmp/w/testswarm.bzz
+	pushs 3	|20,23,/tmp/w/testswarm.bzz
+	tget	|20,23,/tmp/w/testswarm.bzz
+	pushi 2	|21,2,/tmp/w/testswarm.bzz
+	callc	|21,2,/tmp/w/testswarm.bzz
+	pop	|21,2,/tmp/w/testswarm.bzz
+	pushnil	|21,5,/tmp/w/testswarm.bzz
+	pushs 1	|21,5,/tmp/w/testswarm.bzz
+	gload	|21,5,/tmp/w/testswarm.bzz
+	pushs 19	|21,6,/tmp/w/testswarm.bzz
+	pushs 14	|21,20,/tmp/w/testswarm.bzz
+	gload	|21,20,/tmp/w/testswarm.bzz
+	pushs 3	|21,23,/tmp/w/testswarm.bzz
+	tget	|21,23,/tmp/w/testswarm.bzz
+	pushi 2	|22,2,/tmp/w/testswarm.bzz
+	callc	|22,2,/tmp/w/testswarm.bzz
+	pop	|22,2,/tmp/w/testswarm.bzz
+	pushnil	|22,5,/tmp/w/testswarm.bzz
+	pushs 1	|22,5,/tmp/w/testswarm.bzz
+	gload	|22,5,/tmp/w/testswarm.bzz
+	pushs 20	|22,6,/tmp/w/testswarm.bzz
+	pushs 15	|22,20,/tmp/w/testswarm.bzz
+	gload	|22,20,/tmp/w/testswarm.bzz
+	pushs 3	|22,23,/tmp/w/testswarm.bzz
+	tget	|22,23,/tmp/w/testswarm.bzz
+	pushi 2	|23,2,/tmp/w/testswarm.bzz
+	callc	|23,2,/tmp/w/testswarm.bzz
+	pop	|23,2,/tmp/w/testswarm.bzz
+	pushs 9	|23,4,/tmp/w/testswarm.bzz
+	gload	|23,4,/tmp/w/testswarm.bzz
+	dup	|23,9,/tmp/w/testswarm.bzz
+	pushs 21	|23,9,/tmp/w/testswarm.bzz
+	tget	|23,9,/tmp/w/testswarm.bzz
+	pushs 0	|23,17,/tmp/w/testswarm.bzz
+	gload	|23,17,/tmp/w/testswarm.bzz
+	pushi 1	|24,2,/tmp/w/testswarm.bzz
+	callc	|24,2,/tmp/w/testswarm.bzz
+	pop	|24,2,/tmp/w/testswarm.bzz
+	pushs 12	|24,4,/tmp/w/testswarm.bzz
+	gload	|24,4,/tmp/w/testswarm.bzz
+	dup	|24,9,/tmp/w/testswarm.bzz
+	pushs 21	|24,9,/tmp/w/testswarm.bzz
+	tget	|24,9,/tmp/w/testswarm.bzz
+	pushs 6	|24,20,/tmp/w/testswarm.bzz
+	gload	|24,20,/tmp/w/testswarm.bzz
+	pushi 1	|25,2,/tmp/w/testswarm.bzz
+	callc	|25,2,/tmp/w/testswarm.bzz
+	pop	|25,2,/tmp/w/testswarm.bzz
+	pushs 14	|25,4,/tmp/w/testswarm.bzz
+	gload	|25,4,/tmp/w/testswarm.bzz
+	dup	|25,9,/tmp/w/testswarm.bzz
+	pushs 21	|25,9,/tmp/w/testswarm.bzz
+	tget	|25,9,/tmp/w/testswarm.bzz
+	pushs 0	|25,17,/tmp/w/testswarm.bzz
+	gload	|25,17,/tmp/w/testswarm.bzz
+	pushi 1	|26,2,/tmp/w/testswarm.bzz
+	callc	|26,2,/tmp/w/testswarm.bzz
+	pop	|26,2,/tmp/w/testswarm.bzz
+	pushs 15	|26,4,/tmp/w/testswarm.bzz
+	gload	|26,4,/tmp/w/testswarm.bzz
+	dup	|26,9,/tmp/w/testswarm.bzz
+	pushs 21	|26,9,/tmp/w/testswarm.bzz
+	tget	|26,9,/tmp/w/testswarm.bzz
+	pushs 6	|26,20,/tmp/w/testswarm.bzz
+	gload	|26,20,/tmp/w/testswarm.bzz
+	pushi 1	|27,0,/tmp/w/testswarm.bzz
+	callc	|27,0,/tmp/w/testswarm.bzz
+	pop	|27,0,/tmp/w/testswarm.bzz
+	ret0	|0,1,(null)

@@ -1,0 +1,44 @@
+!8
+'init
+'step
+'log
+'battery: charge = 
+'battery
+'available_charge
+', time = 
+'time_left
+
+	pushs 0
+	pushcn @__label_1
+	gstore
+	pushs 1
+	pushcn @__label_2
+	gstore
+	nop
+
+@__label_0
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	ret0	|4,0,/tmp/w/testbattery.bzz
+
+@__label_2
+	pushnil	|5,5,/tmp/w/testbattery.bzz
+	pushs 2	|5,5,/tmp/w/testbattery.bzz
+	gload	|5,5,/tmp/w/testbattery.bzz
+	pushs 3	|5,6,/tmp/w/testbattery.bzz
+	pushs 4	|5,35,/tmp/w/testbattery.bzz
+	gload	|5,35,/tmp/w/testbattery.bzz
+	pushs 5	|5,52,/tmp/w/testbattery.bzz
+	tget	|5,52,/tmp/w/testbattery.bzz
+	pushs 6	|5,54,/tmp/w/testbattery.bzz
+	pushs 4	|5,74,/tmp/w/testbattery.bzz
+	gload	|5,74,/tmp/w/testbattery.bzz
+	pushs 7	|5,84,/tmp/w/testbattery.bzz
+	tget	|5,84,/tmp/w/testbattery.bzz
+	pushi 4	|6,0,/tmp/w/testbattery.bzz
+	callc	|6,0,/tmp/w/testbattery.bzz
+	pop	|6,0,/tmp/w/testbattery.bzz
+	ret0	|0,1,(null)

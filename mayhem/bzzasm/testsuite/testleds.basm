@@ -1,0 +1,331 @@
+!16
+'hsv2rgb
+'r
+'g
+'b
+'v
+'s
+'math
+'abs
+'h
+'pi
+'init
+'count
+'step
+'set_leds
+'reset
+'destroy
+
+	pushs 0
+	pushcn @__label_1
+	gstore
+	pushs 10
+	pushcn @__label_12
+	gstore
+	pushs 12
+	pushcn @__label_13
+	gstore
+	pushs 14
+	pushcn @__label_14
+	gstore
+	pushs 15
+	pushcn @__label_15
+	gstore
+	nop
+
+@__label_0
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	pushnil	|10,10,/tmp/w/testleds.bzz
+	lstore 2	|10,10,/tmp/w/testleds.bzz
+	pusht	|10,13,/tmp/w/testleds.bzz
+	dup	|10,13,/tmp/w/testleds.bzz
+	pushs 1	|10,14,/tmp/w/testleds.bzz
+	pushf 0.0	|10,16,/tmp/w/testleds.bzz
+	tput	|10,19,/tmp/w/testleds.bzz
+	dup	|10,19,/tmp/w/testleds.bzz
+	pushs 2	|10,22,/tmp/w/testleds.bzz
+	pushf 0.0	|10,24,/tmp/w/testleds.bzz
+	tput	|10,27,/tmp/w/testleds.bzz
+	dup	|10,27,/tmp/w/testleds.bzz
+	pushs 3	|10,30,/tmp/w/testleds.bzz
+	pushf 0.0	|10,32,/tmp/w/testleds.bzz
+	tput	|10,35,/tmp/w/testleds.bzz
+	lstore 2	|11,2,/tmp/w/testleds.bzz
+	pushnil	|11,8,/tmp/w/testleds.bzz
+	lstore 3	|11,8,/tmp/w/testleds.bzz
+	lload 1	|11,13,/tmp/w/testleds.bzz
+	pushs 4	|11,16,/tmp/w/testleds.bzz
+	tget	|11,16,/tmp/w/testleds.bzz
+	lload 1	|11,21,/tmp/w/testleds.bzz
+	pushs 5	|12,2,/tmp/w/testleds.bzz
+	tget	|12,2,/tmp/w/testleds.bzz
+	mul	|12,2,/tmp/w/testleds.bzz
+	lstore 3	|12,2,/tmp/w/testleds.bzz
+	pushnil	|12,8,/tmp/w/testleds.bzz
+	lstore 4	|12,8,/tmp/w/testleds.bzz
+	lload 3	|12,12,/tmp/w/testleds.bzz
+	pushi 1	|12,15,/tmp/w/testleds.bzz
+	pushs 6	|12,23,/tmp/w/testleds.bzz
+	gload	|12,23,/tmp/w/testleds.bzz
+	dup	|12,27,/tmp/w/testleds.bzz
+	pushs 7	|12,27,/tmp/w/testleds.bzz
+	tget	|12,27,/tmp/w/testleds.bzz
+	lload 1	|12,32,/tmp/w/testleds.bzz
+	pushs 8	|12,35,/tmp/w/testleds.bzz
+	tget	|12,35,/tmp/w/testleds.bzz
+	pushs 6	|12,42,/tmp/w/testleds.bzz
+	gload	|12,42,/tmp/w/testleds.bzz
+	pushs 9	|12,45,/tmp/w/testleds.bzz
+	tget	|12,45,/tmp/w/testleds.bzz
+	pushi 3	|12,46,/tmp/w/testleds.bzz
+	div	|12,47,/tmp/w/testleds.bzz
+	div	|12,48,/tmp/w/testleds.bzz
+	pushi 2	|12,52,/tmp/w/testleds.bzz
+	mod	|12,54,/tmp/w/testleds.bzz
+	pushi 1	|12,56,/tmp/w/testleds.bzz
+	sub	|12,57,/tmp/w/testleds.bzz
+	pushi 1	|12,58,/tmp/w/testleds.bzz
+	callc	|12,58,/tmp/w/testleds.bzz
+	sub	|12,58,/tmp/w/testleds.bzz
+	mul	|13,2,/tmp/w/testleds.bzz
+	lstore 4	|13,2,/tmp/w/testleds.bzz
+	pushnil	|13,8,/tmp/w/testleds.bzz
+	lstore 5	|13,8,/tmp/w/testleds.bzz
+	lload 1	|13,13,/tmp/w/testleds.bzz
+	pushs 4	|13,16,/tmp/w/testleds.bzz
+	tget	|13,16,/tmp/w/testleds.bzz
+	lload 3	|14,2,/tmp/w/testleds.bzz
+	sub	|14,2,/tmp/w/testleds.bzz
+	lstore 5	|14,2,/tmp/w/testleds.bzz
+	lload 1	|14,8,/tmp/w/testleds.bzz
+	pushs 8	|14,11,/tmp/w/testleds.bzz
+	tget	|14,11,/tmp/w/testleds.bzz
+	pushs 6	|14,17,/tmp/w/testleds.bzz
+	gload	|14,17,/tmp/w/testleds.bzz
+	pushs 9	|14,20,/tmp/w/testleds.bzz
+	tget	|14,20,/tmp/w/testleds.bzz
+	pushi 3	|14,21,/tmp/w/testleds.bzz
+	div	|14,22,/tmp/w/testleds.bzz
+	lt	|14,22,/tmp/w/testleds.bzz
+	jumpz @__label_2	|14,24,/tmp/w/testleds.bzz
+	lload 2	|15,7,/tmp/w/testleds.bzz
+	pushs 1	|15,10,/tmp/w/testleds.bzz
+	lload 3	|16,4,/tmp/w/testleds.bzz
+	tput	|16,4,/tmp/w/testleds.bzz
+	lload 2	|16,7,/tmp/w/testleds.bzz
+	pushs 2	|16,10,/tmp/w/testleds.bzz
+	lload 4	|17,2,/tmp/w/testleds.bzz
+	tput	|17,2,/tmp/w/testleds.bzz
+	jump @__label_3	|18,7,/tmp/w/testleds.bzz
+@__label_2	|18,7,/tmp/w/testleds.bzz
+	lload 1	|18,13,/tmp/w/testleds.bzz
+	pushs 8	|18,16,/tmp/w/testleds.bzz
+	tget	|18,16,/tmp/w/testleds.bzz
+	pushi 2	|18,18,/tmp/w/testleds.bzz
+	pushs 6	|18,24,/tmp/w/testleds.bzz
+	gload	|18,24,/tmp/w/testleds.bzz
+	pushs 9	|18,27,/tmp/w/testleds.bzz
+	tget	|18,27,/tmp/w/testleds.bzz
+	mul	|18,27,/tmp/w/testleds.bzz
+	pushi 3	|18,28,/tmp/w/testleds.bzz
+	div	|18,29,/tmp/w/testleds.bzz
+	lt	|18,29,/tmp/w/testleds.bzz
+	jumpz @__label_4	|18,31,/tmp/w/testleds.bzz
+	lload 2	|19,7,/tmp/w/testleds.bzz
+	pushs 1	|19,10,/tmp/w/testleds.bzz
+	lload 4	|20,4,/tmp/w/testleds.bzz
+	tput	|20,4,/tmp/w/testleds.bzz
+	lload 2	|20,7,/tmp/w/testleds.bzz
+	pushs 2	|20,10,/tmp/w/testleds.bzz
+	lload 3	|21,2,/tmp/w/testleds.bzz
+	tput	|21,2,/tmp/w/testleds.bzz
+	jump @__label_5	|22,7,/tmp/w/testleds.bzz
+@__label_4	|22,7,/tmp/w/testleds.bzz
+	lload 1	|22,13,/tmp/w/testleds.bzz
+	pushs 8	|22,16,/tmp/w/testleds.bzz
+	tget	|22,16,/tmp/w/testleds.bzz
+	pushs 6	|22,22,/tmp/w/testleds.bzz
+	gload	|22,22,/tmp/w/testleds.bzz
+	pushs 9	|22,25,/tmp/w/testleds.bzz
+	tget	|22,25,/tmp/w/testleds.bzz
+	lt	|22,25,/tmp/w/testleds.bzz
+	jumpz @__label_6	|22,27,/tmp/w/testleds.bzz
+	lload 2	|23,7,/tmp/w/testleds.bzz
+	pushs 2	|23,10,/tmp/w/testleds.bzz
+	lload 3	|24,4,/tmp/w/testleds.bzz
+	tput	|24,4,/tmp/w/testleds.bzz
+	lload 2	|24,7,/tmp/w/testleds.bzz
+	pushs 3	|24,10,/tmp/w/testleds.bzz
+	lload 4	|25,2,/tmp/w/testleds.bzz
+	tput	|25,2,/tmp/w/testleds.bzz
+	jump @__label_7	|26,7,/tmp/w/testleds.bzz
+@__label_6	|26,7,/tmp/w/testleds.bzz
+	lload 1	|26,13,/tmp/w/testleds.bzz
+	pushs 8	|26,16,/tmp/w/testleds.bzz
+	tget	|26,16,/tmp/w/testleds.bzz
+	pushi 4	|26,18,/tmp/w/testleds.bzz
+	pushs 6	|26,24,/tmp/w/testleds.bzz
+	gload	|26,24,/tmp/w/testleds.bzz
+	pushs 9	|26,27,/tmp/w/testleds.bzz
+	tget	|26,27,/tmp/w/testleds.bzz
+	mul	|26,27,/tmp/w/testleds.bzz
+	pushi 3	|26,28,/tmp/w/testleds.bzz
+	div	|26,29,/tmp/w/testleds.bzz
+	lt	|26,29,/tmp/w/testleds.bzz
+	jumpz @__label_8	|26,31,/tmp/w/testleds.bzz
+	lload 2	|27,7,/tmp/w/testleds.bzz
+	pushs 2	|27,10,/tmp/w/testleds.bzz
+	lload 4	|28,4,/tmp/w/testleds.bzz
+	tput	|28,4,/tmp/w/testleds.bzz
+	lload 2	|28,7,/tmp/w/testleds.bzz
+	pushs 3	|28,10,/tmp/w/testleds.bzz
+	lload 3	|29,2,/tmp/w/testleds.bzz
+	tput	|29,2,/tmp/w/testleds.bzz
+	jump @__label_9	|30,7,/tmp/w/testleds.bzz
+@__label_8	|30,7,/tmp/w/testleds.bzz
+	lload 1	|30,13,/tmp/w/testleds.bzz
+	pushs 8	|30,16,/tmp/w/testleds.bzz
+	tget	|30,16,/tmp/w/testleds.bzz
+	pushi 5	|30,18,/tmp/w/testleds.bzz
+	pushs 6	|30,24,/tmp/w/testleds.bzz
+	gload	|30,24,/tmp/w/testleds.bzz
+	pushs 9	|30,27,/tmp/w/testleds.bzz
+	tget	|30,27,/tmp/w/testleds.bzz
+	mul	|30,27,/tmp/w/testleds.bzz
+	pushi 3	|30,28,/tmp/w/testleds.bzz
+	div	|30,29,/tmp/w/testleds.bzz
+	lt	|30,29,/tmp/w/testleds.bzz
+	jumpz @__label_10	|30,31,/tmp/w/testleds.bzz
+	lload 2	|31,7,/tmp/w/testleds.bzz
+	pushs 1	|31,10,/tmp/w/testleds.bzz
+	lload 4	|32,4,/tmp/w/testleds.bzz
+	tput	|32,4,/tmp/w/testleds.bzz
+	lload 2	|32,7,/tmp/w/testleds.bzz
+	pushs 3	|32,10,/tmp/w/testleds.bzz
+	lload 3	|33,2,/tmp/w/testleds.bzz
+	tput	|33,2,/tmp/w/testleds.bzz
+	jump @__label_11	|34,7,/tmp/w/testleds.bzz
+@__label_10	|34,7,/tmp/w/testleds.bzz
+	lload 2	|35,7,/tmp/w/testleds.bzz
+	pushs 1	|35,10,/tmp/w/testleds.bzz
+	lload 3	|36,4,/tmp/w/testleds.bzz
+	tput	|36,4,/tmp/w/testleds.bzz
+	lload 2	|36,7,/tmp/w/testleds.bzz
+	pushs 3	|36,10,/tmp/w/testleds.bzz
+	lload 4	|37,2,/tmp/w/testleds.bzz
+	tput	|37,2,/tmp/w/testleds.bzz
+@__label_11	|38,2,/tmp/w/testleds.bzz
+@__label_9	|38,2,/tmp/w/testleds.bzz
+@__label_7	|38,2,/tmp/w/testleds.bzz
+@__label_5	|38,2,/tmp/w/testleds.bzz
+@__label_3	|38,2,/tmp/w/testleds.bzz
+	lload 2	|38,5,/tmp/w/testleds.bzz
+	pushs 1	|38,8,/tmp/w/testleds.bzz
+	pushi 255	|38,10,/tmp/w/testleds.bzz
+	lload 2	|38,20,/tmp/w/testleds.bzz
+	pushs 1	|38,23,/tmp/w/testleds.bzz
+	tget	|38,23,/tmp/w/testleds.bzz
+	lload 5	|38,26,/tmp/w/testleds.bzz
+	add	|38,26,/tmp/w/testleds.bzz
+	mul	|39,2,/tmp/w/testleds.bzz
+	tput	|39,2,/tmp/w/testleds.bzz
+	lload 2	|39,5,/tmp/w/testleds.bzz
+	pushs 2	|39,8,/tmp/w/testleds.bzz
+	pushi 255	|39,10,/tmp/w/testleds.bzz
+	lload 2	|39,20,/tmp/w/testleds.bzz
+	pushs 2	|39,23,/tmp/w/testleds.bzz
+	tget	|39,23,/tmp/w/testleds.bzz
+	lload 5	|39,26,/tmp/w/testleds.bzz
+	add	|39,26,/tmp/w/testleds.bzz
+	mul	|40,2,/tmp/w/testleds.bzz
+	tput	|40,2,/tmp/w/testleds.bzz
+	lload 2	|40,5,/tmp/w/testleds.bzz
+	pushs 3	|40,8,/tmp/w/testleds.bzz
+	pushi 255	|40,10,/tmp/w/testleds.bzz
+	lload 2	|40,20,/tmp/w/testleds.bzz
+	pushs 3	|40,23,/tmp/w/testleds.bzz
+	tget	|40,23,/tmp/w/testleds.bzz
+	lload 5	|40,26,/tmp/w/testleds.bzz
+	add	|40,26,/tmp/w/testleds.bzz
+	mul	|41,2,/tmp/w/testleds.bzz
+	tput	|41,2,/tmp/w/testleds.bzz
+	lload 2	|42,0,/tmp/w/testleds.bzz
+	ret1	|42,0,/tmp/w/testleds.bzz
+	lremove 4	|47,0,/tmp/w/testleds.bzz
+	ret0	|47,0,/tmp/w/testleds.bzz
+
+@__label_12
+	pushs 11	|48,9,/tmp/w/testleds.bzz
+	pushi 0	|48,11,/tmp/w/testleds.bzz
+	gstore	|49,0,/tmp/w/testleds.bzz
+	ret0	|55,0,/tmp/w/testleds.bzz
+
+@__label_13
+	pushnil	|56,10,/tmp/w/testleds.bzz
+	lstore 1	|56,10,/tmp/w/testleds.bzz
+	pusht	|56,13,/tmp/w/testleds.bzz
+	dup	|56,13,/tmp/w/testleds.bzz
+	pushs 8	|56,14,/tmp/w/testleds.bzz
+	pushs 11	|56,22,/tmp/w/testleds.bzz
+	gload	|56,22,/tmp/w/testleds.bzz
+	pushf 180.0	|56,24,/tmp/w/testleds.bzz
+	div	|56,30,/tmp/w/testleds.bzz
+	pushs 6	|56,36,/tmp/w/testleds.bzz
+	gload	|56,36,/tmp/w/testleds.bzz
+	pushs 9	|56,39,/tmp/w/testleds.bzz
+	tget	|56,39,/tmp/w/testleds.bzz
+	mul	|56,39,/tmp/w/testleds.bzz
+	tput	|56,39,/tmp/w/testleds.bzz
+	dup	|56,39,/tmp/w/testleds.bzz
+	pushs 5	|56,42,/tmp/w/testleds.bzz
+	pushf 1.0	|56,44,/tmp/w/testleds.bzz
+	tput	|56,47,/tmp/w/testleds.bzz
+	dup	|56,47,/tmp/w/testleds.bzz
+	pushs 4	|56,50,/tmp/w/testleds.bzz
+	pushf 1.0	|56,52,/tmp/w/testleds.bzz
+	tput	|56,55,/tmp/w/testleds.bzz
+	lstore 1	|57,2,/tmp/w/testleds.bzz
+	pushnil	|57,10,/tmp/w/testleds.bzz
+	lstore 2	|57,10,/tmp/w/testleds.bzz
+	pushnil	|57,19,/tmp/w/testleds.bzz
+	pushs 0	|57,19,/tmp/w/testleds.bzz
+	gload	|57,19,/tmp/w/testleds.bzz
+	lload 1	|57,23,/tmp/w/testleds.bzz
+	pushi 1	|58,2,/tmp/w/testleds.bzz
+	callc	|58,2,/tmp/w/testleds.bzz
+	lstore 2	|58,2,/tmp/w/testleds.bzz
+	pushnil	|58,10,/tmp/w/testleds.bzz
+	pushs 13	|58,10,/tmp/w/testleds.bzz
+	gload	|58,10,/tmp/w/testleds.bzz
+	lload 2	|58,14,/tmp/w/testleds.bzz
+	pushs 1	|58,16,/tmp/w/testleds.bzz
+	tget	|58,16,/tmp/w/testleds.bzz
+	lload 2	|58,21,/tmp/w/testleds.bzz
+	pushs 2	|58,23,/tmp/w/testleds.bzz
+	tget	|58,23,/tmp/w/testleds.bzz
+	lload 2	|58,28,/tmp/w/testleds.bzz
+	pushs 3	|58,30,/tmp/w/testleds.bzz
+	tget	|58,30,/tmp/w/testleds.bzz
+	pushi 3	|59,2,/tmp/w/testleds.bzz
+	callc	|59,2,/tmp/w/testleds.bzz
+	pop	|59,2,/tmp/w/testleds.bzz
+	pushs 11	|59,8,/tmp/w/testleds.bzz
+	pushs 11	|59,17,/tmp/w/testleds.bzz
+	gload	|59,17,/tmp/w/testleds.bzz
+	pushi 1	|59,19,/tmp/w/testleds.bzz
+	add	|59,20,/tmp/w/testleds.bzz
+	pushi 360	|59,24,/tmp/w/testleds.bzz
+	mod	|60,0,/tmp/w/testleds.bzz
+	gstore	|60,0,/tmp/w/testleds.bzz
+	lremove 2	|69,0,/tmp/w/testleds.bzz
+	ret0	|69,0,/tmp/w/testleds.bzz
+
+@__label_14
+	ret0	|77,0,/tmp/w/testleds.bzz
+
+@__label_15
+	ret0	|0,1,(null)

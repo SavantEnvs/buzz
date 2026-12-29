@@ -1,0 +1,14 @@
+# function f() {
+#   return self
+# }
+
+# f()
+
+# t = {}
+# t.x = f
+
+# t.x()
+
+function g(x, y) {
+  return x - y
+}

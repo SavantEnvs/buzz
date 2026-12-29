@@ -1,0 +1,361 @@
+!36
+'init
+'s
+'swarm
+'create
+'select
+'id
+'o
+'others
+'step
+'log
+'ROBOT 
+': 
+'neighbors
+'count
+' neighbors
+'exec
+'printaccum
+'destroy
+'print_neighbor_accum
+': NEIGHBOR<id=
+', dist=
+'distance
+', azimuth=
+'azimuth
+', elevation=
+'elevation
+', accum = 
+'>
+' is in swarm 
+'kin
+'reduce
+': accum = 
+'printkin
+'foreach
+'printnonkin
+'nonkin
+
+	pushs 0
+	pushcn @__label_1
+	gstore
+	pushs 8
+	pushcn @__label_2
+	gstore
+	pushs 17
+	pushcn @__label_3
+	gstore
+	pushs 18
+	pushcn @__label_4
+	gstore
+	pushs 16
+	pushcn @__label_5
+	gstore
+	pushs 32
+	pushcn @__label_6
+	gstore
+	pushs 34
+	pushcn @__label_8
+	gstore
+	nop
+
+@__label_0
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	pushs 1	|2,4,/tmp/w/testneighbors.bzz
+	pushs 2	|2,11,/tmp/w/testneighbors.bzz
+	gload	|2,11,/tmp/w/testneighbors.bzz
+	dup	|2,18,/tmp/w/testneighbors.bzz
+	pushs 3	|2,18,/tmp/w/testneighbors.bzz
+	tget	|2,18,/tmp/w/testneighbors.bzz
+	pushi 1	|2,19,/tmp/w/testneighbors.bzz
+	pushi 1	|3,2,/tmp/w/testneighbors.bzz
+	callc	|3,2,/tmp/w/testneighbors.bzz
+	gstore	|3,2,/tmp/w/testneighbors.bzz
+	pushs 1	|3,3,/tmp/w/testneighbors.bzz
+	gload	|3,3,/tmp/w/testneighbors.bzz
+	dup	|3,10,/tmp/w/testneighbors.bzz
+	pushs 4	|3,10,/tmp/w/testneighbors.bzz
+	tget	|3,10,/tmp/w/testneighbors.bzz
+	pushs 5	|3,14,/tmp/w/testneighbors.bzz
+	gload	|3,14,/tmp/w/testneighbors.bzz
+	pushi 2	|3,16,/tmp/w/testneighbors.bzz
+	mod	|3,18,/tmp/w/testneighbors.bzz
+	pushi 0	|3,21,/tmp/w/testneighbors.bzz
+	eq	|3,22,/tmp/w/testneighbors.bzz
+	pushi 1	|4,2,/tmp/w/testneighbors.bzz
+	callc	|4,2,/tmp/w/testneighbors.bzz
+	pop	|4,2,/tmp/w/testneighbors.bzz
+	pushs 6	|4,4,/tmp/w/testneighbors.bzz
+	pushs 1	|4,7,/tmp/w/testneighbors.bzz
+	gload	|4,7,/tmp/w/testneighbors.bzz
+	dup	|4,14,/tmp/w/testneighbors.bzz
+	pushs 7	|4,14,/tmp/w/testneighbors.bzz
+	tget	|4,14,/tmp/w/testneighbors.bzz
+	pushi 2	|4,15,/tmp/w/testneighbors.bzz
+	pushi 1	|5,0,/tmp/w/testneighbors.bzz
+	callc	|5,0,/tmp/w/testneighbors.bzz
+	gstore	|5,0,/tmp/w/testneighbors.bzz
+	ret0	|7,0,/tmp/w/testneighbors.bzz
+
+@__label_2
+	pushnil	|8,5,/tmp/w/testneighbors.bzz
+	pushs 9	|8,5,/tmp/w/testneighbors.bzz
+	gload	|8,5,/tmp/w/testneighbors.bzz
+	pushs 10	|8,6,/tmp/w/testneighbors.bzz
+	pushs 5	|8,18,/tmp/w/testneighbors.bzz
+	gload	|8,18,/tmp/w/testneighbors.bzz
+	pushs 11	|8,20,/tmp/w/testneighbors.bzz
+	pushs 12	|8,35,/tmp/w/testneighbors.bzz
+	gload	|8,35,/tmp/w/testneighbors.bzz
+	dup	|8,41,/tmp/w/testneighbors.bzz
+	pushs 13	|8,41,/tmp/w/testneighbors.bzz
+	tget	|8,41,/tmp/w/testneighbors.bzz
+	pushi 0	|8,43,/tmp/w/testneighbors.bzz
+	callc	|8,43,/tmp/w/testneighbors.bzz
+	pushs 14	|8,45,/tmp/w/testneighbors.bzz
+	pushi 5	|10,2,/tmp/w/testneighbors.bzz
+	callc	|10,2,/tmp/w/testneighbors.bzz
+	pop	|10,2,/tmp/w/testneighbors.bzz
+	pushs 1	|10,3,/tmp/w/testneighbors.bzz
+	gload	|10,3,/tmp/w/testneighbors.bzz
+	dup	|10,8,/tmp/w/testneighbors.bzz
+	pushs 15	|10,8,/tmp/w/testneighbors.bzz
+	tget	|10,8,/tmp/w/testneighbors.bzz
+	pushs 16	|10,19,/tmp/w/testneighbors.bzz
+	gload	|10,19,/tmp/w/testneighbors.bzz
+	pushi 1	|11,2,/tmp/w/testneighbors.bzz
+	callc	|11,2,/tmp/w/testneighbors.bzz
+	pop	|11,2,/tmp/w/testneighbors.bzz
+	pushs 6	|11,3,/tmp/w/testneighbors.bzz
+	gload	|11,3,/tmp/w/testneighbors.bzz
+	dup	|11,8,/tmp/w/testneighbors.bzz
+	pushs 15	|11,8,/tmp/w/testneighbors.bzz
+	tget	|11,8,/tmp/w/testneighbors.bzz
+	pushs 16	|11,19,/tmp/w/testneighbors.bzz
+	gload	|11,19,/tmp/w/testneighbors.bzz
+	pushi 1	|13,2,/tmp/w/testneighbors.bzz
+	callc	|13,2,/tmp/w/testneighbors.bzz
+	pop	|13,2,/tmp/w/testneighbors.bzz
+	pushnil	|13,5,/tmp/w/testneighbors.bzz
+	pushs 9	|13,5,/tmp/w/testneighbors.bzz
+	gload	|13,5,/tmp/w/testneighbors.bzz
+	pushi 0	|14,0,/tmp/w/testneighbors.bzz
+	callc	|14,0,/tmp/w/testneighbors.bzz
+	pop	|14,0,/tmp/w/testneighbors.bzz
+	ret0	|16,0,/tmp/w/testneighbors.bzz
+
+@__label_3
+	ret0	|19,0,/tmp/w/testneighbors.bzz
+
+@__label_4
+	lload 3	|20,16,/tmp/w/testneighbors.bzz
+	pushi 1	|20,18,/tmp/w/testneighbors.bzz
+	add	|21,2,/tmp/w/testneighbors.bzz
+	lstore 3	|21,2,/tmp/w/testneighbors.bzz
+	pushnil	|21,5,/tmp/w/testneighbors.bzz
+	pushs 9	|21,5,/tmp/w/testneighbors.bzz
+	gload	|21,5,/tmp/w/testneighbors.bzz
+	pushs 10	|21,6,/tmp/w/testneighbors.bzz
+	pushs 5	|21,18,/tmp/w/testneighbors.bzz
+	gload	|21,18,/tmp/w/testneighbors.bzz
+	pushs 19	|21,20,/tmp/w/testneighbors.bzz
+	lload 1	|21,41,/tmp/w/testneighbors.bzz
+	pushs 20	|21,43,/tmp/w/testneighbors.bzz
+	lload 2	|21,58,/tmp/w/testneighbors.bzz
+	pushs 21	|21,67,/tmp/w/testneighbors.bzz
+	tget	|21,67,/tmp/w/testneighbors.bzz
+	pushs 22	|21,69,/tmp/w/testneighbors.bzz
+	lload 2	|21,87,/tmp/w/testneighbors.bzz
+	pushs 23	|21,95,/tmp/w/testneighbors.bzz
+	tget	|21,95,/tmp/w/testneighbors.bzz
+	pushs 24	|21,97,/tmp/w/testneighbors.bzz
+	lload 2	|21,117,/tmp/w/testneighbors.bzz
+	pushs 25	|21,127,/tmp/w/testneighbors.bzz
+	tget	|21,127,/tmp/w/testneighbors.bzz
+	pushs 26	|21,129,/tmp/w/testneighbors.bzz
+	lload 3	|21,148,/tmp/w/testneighbors.bzz
+	pushs 27	|21,150,/tmp/w/testneighbors.bzz
+	pushi 13	|22,2,/tmp/w/testneighbors.bzz
+	callc	|22,2,/tmp/w/testneighbors.bzz
+	pop	|22,2,/tmp/w/testneighbors.bzz
+	lload 3	|23,0,/tmp/w/testneighbors.bzz
+	ret1	|23,0,/tmp/w/testneighbors.bzz
+	ret0	|25,0,/tmp/w/testneighbors.bzz
+
+@__label_5
+	pushnil	|27,2,/tmp/w/testneighbors.bzz
+	lstore 1	|27,2,/tmp/w/testneighbors.bzz
+	pushnil	|27,5,/tmp/w/testneighbors.bzz
+	pushs 9	|27,5,/tmp/w/testneighbors.bzz
+	gload	|27,5,/tmp/w/testneighbors.bzz
+	pushs 10	|27,6,/tmp/w/testneighbors.bzz
+	pushs 5	|27,18,/tmp/w/testneighbors.bzz
+	gload	|27,18,/tmp/w/testneighbors.bzz
+	pushs 28	|27,20,/tmp/w/testneighbors.bzz
+	pushs 2	|27,42,/tmp/w/testneighbors.bzz
+	gload	|27,42,/tmp/w/testneighbors.bzz
+	dup	|27,45,/tmp/w/testneighbors.bzz
+	pushs 5	|27,45,/tmp/w/testneighbors.bzz
+	tget	|27,45,/tmp/w/testneighbors.bzz
+	pushi 0	|27,47,/tmp/w/testneighbors.bzz
+	callc	|27,47,/tmp/w/testneighbors.bzz
+	pushi 4	|28,2,/tmp/w/testneighbors.bzz
+	callc	|28,2,/tmp/w/testneighbors.bzz
+	pop	|28,2,/tmp/w/testneighbors.bzz
+	pushi 17	|28,10,/tmp/w/testneighbors.bzz
+	lstore 1	|29,2,/tmp/w/testneighbors.bzz
+	pushs 12	|29,19,/tmp/w/testneighbors.bzz
+	gload	|29,19,/tmp/w/testneighbors.bzz
+	dup	|29,23,/tmp/w/testneighbors.bzz
+	pushs 29	|29,23,/tmp/w/testneighbors.bzz
+	tget	|29,23,/tmp/w/testneighbors.bzz
+	pushi 0	|29,25,/tmp/w/testneighbors.bzz
+	callc	|29,25,/tmp/w/testneighbors.bzz
+	dup	|29,32,/tmp/w/testneighbors.bzz
+	pushs 30	|29,32,/tmp/w/testneighbors.bzz
+	tget	|29,32,/tmp/w/testneighbors.bzz
+	pushs 18	|29,53,/tmp/w/testneighbors.bzz
+	gload	|29,53,/tmp/w/testneighbors.bzz
+	lload 1	|29,60,/tmp/w/testneighbors.bzz
+	pushi 2	|30,2,/tmp/w/testneighbors.bzz
+	callc	|30,2,/tmp/w/testneighbors.bzz
+	lstore 1	|30,2,/tmp/w/testneighbors.bzz
+	pushnil	|30,5,/tmp/w/testneighbors.bzz
+	pushs 9	|30,5,/tmp/w/testneighbors.bzz
+	gload	|30,5,/tmp/w/testneighbors.bzz
+	pushs 10	|30,6,/tmp/w/testneighbors.bzz
+	pushs 5	|30,18,/tmp/w/testneighbors.bzz
+	gload	|30,18,/tmp/w/testneighbors.bzz
+	pushs 31	|30,20,/tmp/w/testneighbors.bzz
+	lload 1	|30,39,/tmp/w/testneighbors.bzz
+	pushi 4	|31,0,/tmp/w/testneighbors.bzz
+	callc	|31,0,/tmp/w/testneighbors.bzz
+	pop	|31,0,/tmp/w/testneighbors.bzz
+	lremove 1	|33,0,/tmp/w/testneighbors.bzz
+	ret0	|33,0,/tmp/w/testneighbors.bzz
+
+@__label_6
+	pushnil	|34,5,/tmp/w/testneighbors.bzz
+	pushs 9	|34,5,/tmp/w/testneighbors.bzz
+	gload	|34,5,/tmp/w/testneighbors.bzz
+	pushs 10	|34,6,/tmp/w/testneighbors.bzz
+	pushs 5	|34,18,/tmp/w/testneighbors.bzz
+	gload	|34,18,/tmp/w/testneighbors.bzz
+	pushs 28	|34,20,/tmp/w/testneighbors.bzz
+	pushs 2	|34,42,/tmp/w/testneighbors.bzz
+	gload	|34,42,/tmp/w/testneighbors.bzz
+	dup	|34,45,/tmp/w/testneighbors.bzz
+	pushs 5	|34,45,/tmp/w/testneighbors.bzz
+	tget	|34,45,/tmp/w/testneighbors.bzz
+	pushi 0	|34,47,/tmp/w/testneighbors.bzz
+	callc	|34,47,/tmp/w/testneighbors.bzz
+	pushi 4	|35,2,/tmp/w/testneighbors.bzz
+	callc	|35,2,/tmp/w/testneighbors.bzz
+	pop	|35,2,/tmp/w/testneighbors.bzz
+	pushs 12	|35,11,/tmp/w/testneighbors.bzz
+	gload	|35,11,/tmp/w/testneighbors.bzz
+	dup	|35,15,/tmp/w/testneighbors.bzz
+	pushs 29	|35,15,/tmp/w/testneighbors.bzz
+	tget	|35,15,/tmp/w/testneighbors.bzz
+	pushi 0	|35,17,/tmp/w/testneighbors.bzz
+	callc	|35,17,/tmp/w/testneighbors.bzz
+	dup	|35,25,/tmp/w/testneighbors.bzz
+	pushs 33	|35,25,/tmp/w/testneighbors.bzz
+	tget	|35,25,/tmp/w/testneighbors.bzz
+	pushl @__label_7	|35,26,/tmp/w/testneighbors.bzz
+	pushi 1	|38,0,/tmp/w/testneighbors.bzz
+	callc	|38,0,/tmp/w/testneighbors.bzz
+	pop	|38,0,/tmp/w/testneighbors.bzz
+	ret0	|40,0,/tmp/w/testneighbors.bzz
+
+@__label_7
+	pushnil	|36,9,/tmp/w/testneighbors.bzz
+	pushs 9	|36,9,/tmp/w/testneighbors.bzz
+	gload	|36,9,/tmp/w/testneighbors.bzz
+	pushs 10	|36,10,/tmp/w/testneighbors.bzz
+	pushs 5	|36,22,/tmp/w/testneighbors.bzz
+	gload	|36,22,/tmp/w/testneighbors.bzz
+	pushs 19	|36,24,/tmp/w/testneighbors.bzz
+	lload 1	|36,45,/tmp/w/testneighbors.bzz
+	pushs 20	|36,47,/tmp/w/testneighbors.bzz
+	lload 2	|36,62,/tmp/w/testneighbors.bzz
+	pushs 21	|36,71,/tmp/w/testneighbors.bzz
+	tget	|36,71,/tmp/w/testneighbors.bzz
+	pushs 22	|36,73,/tmp/w/testneighbors.bzz
+	lload 2	|36,91,/tmp/w/testneighbors.bzz
+	pushs 23	|36,99,/tmp/w/testneighbors.bzz
+	tget	|36,99,/tmp/w/testneighbors.bzz
+	pushs 24	|36,101,/tmp/w/testneighbors.bzz
+	lload 2	|36,121,/tmp/w/testneighbors.bzz
+	pushs 25	|36,131,/tmp/w/testneighbors.bzz
+	tget	|36,131,/tmp/w/testneighbors.bzz
+	pushs 27	|36,133,/tmp/w/testneighbors.bzz
+	pushi 11	|37,4,/tmp/w/testneighbors.bzz
+	callc	|37,4,/tmp/w/testneighbors.bzz
+	pop	|37,4,/tmp/w/testneighbors.bzz
+	ret0	|37,5,/tmp/w/testneighbors.bzz
+
+@__label_8
+	pushnil	|41,5,/tmp/w/testneighbors.bzz
+	pushs 9	|41,5,/tmp/w/testneighbors.bzz
+	gload	|41,5,/tmp/w/testneighbors.bzz
+	pushs 10	|41,6,/tmp/w/testneighbors.bzz
+	pushs 5	|41,18,/tmp/w/testneighbors.bzz
+	gload	|41,18,/tmp/w/testneighbors.bzz
+	pushs 28	|41,20,/tmp/w/testneighbors.bzz
+	pushs 2	|41,42,/tmp/w/testneighbors.bzz
+	gload	|41,42,/tmp/w/testneighbors.bzz
+	dup	|41,45,/tmp/w/testneighbors.bzz
+	pushs 5	|41,45,/tmp/w/testneighbors.bzz
+	tget	|41,45,/tmp/w/testneighbors.bzz
+	pushi 0	|41,47,/tmp/w/testneighbors.bzz
+	callc	|41,47,/tmp/w/testneighbors.bzz
+	pushi 4	|42,2,/tmp/w/testneighbors.bzz
+	callc	|42,2,/tmp/w/testneighbors.bzz
+	pop	|42,2,/tmp/w/testneighbors.bzz
+	pushs 12	|42,11,/tmp/w/testneighbors.bzz
+	gload	|42,11,/tmp/w/testneighbors.bzz
+	dup	|42,18,/tmp/w/testneighbors.bzz
+	pushs 35	|42,18,/tmp/w/testneighbors.bzz
+	tget	|42,18,/tmp/w/testneighbors.bzz
+	pushi 0	|42,20,/tmp/w/testneighbors.bzz
+	callc	|42,20,/tmp/w/testneighbors.bzz
+	dup	|42,28,/tmp/w/testneighbors.bzz
+	pushs 33	|42,28,/tmp/w/testneighbors.bzz
+	tget	|42,28,/tmp/w/testneighbors.bzz
+	pushl @__label_9	|42,29,/tmp/w/testneighbors.bzz
+	pushi 1	|45,0,/tmp/w/testneighbors.bzz
+	callc	|45,0,/tmp/w/testneighbors.bzz
+	pop	|45,0,/tmp/w/testneighbors.bzz
+	ret0	|0,1,(null)
+
+@__label_9
+	pushnil	|43,9,/tmp/w/testneighbors.bzz
+	pushs 9	|43,9,/tmp/w/testneighbors.bzz
+	gload	|43,9,/tmp/w/testneighbors.bzz
+	pushs 10	|43,10,/tmp/w/testneighbors.bzz
+	pushs 5	|43,22,/tmp/w/testneighbors.bzz
+	gload	|43,22,/tmp/w/testneighbors.bzz
+	pushs 19	|43,24,/tmp/w/testneighbors.bzz
+	lload 1	|43,45,/tmp/w/testneighbors.bzz
+	pushs 20	|43,47,/tmp/w/testneighbors.bzz
+	lload 2	|43,62,/tmp/w/testneighbors.bzz
+	pushs 21	|43,71,/tmp/w/testneighbors.bzz
+	tget	|43,71,/tmp/w/testneighbors.bzz
+	pushs 22	|43,73,/tmp/w/testneighbors.bzz
+	lload 2	|43,91,/tmp/w/testneighbors.bzz
+	pushs 23	|43,99,/tmp/w/testneighbors.bzz
+	tget	|43,99,/tmp/w/testneighbors.bzz
+	pushs 24	|43,101,/tmp/w/testneighbors.bzz
+	lload 2	|43,121,/tmp/w/testneighbors.bzz
+	pushs 25	|43,131,/tmp/w/testneighbors.bzz
+	tget	|43,131,/tmp/w/testneighbors.bzz
+	pushs 27	|43,133,/tmp/w/testneighbors.bzz
+	pushi 11	|44,4,/tmp/w/testneighbors.bzz
+	callc	|44,4,/tmp/w/testneighbors.bzz
+	pop	|44,4,/tmp/w/testneighbors.bzz
+	ret0	|44,5,/tmp/w/testneighbors.bzz

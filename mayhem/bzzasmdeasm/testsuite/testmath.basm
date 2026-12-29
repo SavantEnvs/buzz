@@ -1,0 +1,237 @@
+!26
+'log
+'PI 
+'math
+'pi
+'MIN(3, 4.5) 
+'min
+'MAX(3, 4.5) 
+'max
+'LOG(10) 
+'LOG2(10) 
+'log2
+'LOG10(10) 
+'log10
+'SIN(3.1415) 
+'sin
+'COS(3.1415) 
+'cos
+'TAN(3.1415) 
+'tan
+'2+3-4 = 
+'2*3-4 = 
+'2+3*4 = 
+'5^(4%(3*(2+1))) = 
+'math.rng.uniform(1,2) = 
+'rng
+'uniform
+
+	nop
+
+@__label_0
+	pushnil	|1,3,/tmp/w/testmath.bzz
+	pushs 0	|1,3,/tmp/w/testmath.bzz
+	gload	|1,3,/tmp/w/testmath.bzz
+	pushs 1	|1,4,/tmp/w/testmath.bzz
+	pushs 2	|1,24,/tmp/w/testmath.bzz
+	gload	|1,24,/tmp/w/testmath.bzz
+	pushs 3	|1,27,/tmp/w/testmath.bzz
+	tget	|1,27,/tmp/w/testmath.bzz
+	pushi 2	|2,0,/tmp/w/testmath.bzz
+	callc	|2,0,/tmp/w/testmath.bzz
+	pop	|2,0,/tmp/w/testmath.bzz
+	pushnil	|2,3,/tmp/w/testmath.bzz
+	pushs 0	|2,3,/tmp/w/testmath.bzz
+	gload	|2,3,/tmp/w/testmath.bzz
+	pushs 4	|2,4,/tmp/w/testmath.bzz
+	pushs 2	|2,24,/tmp/w/testmath.bzz
+	gload	|2,24,/tmp/w/testmath.bzz
+	dup	|2,30,/tmp/w/testmath.bzz
+	pushs 5	|2,30,/tmp/w/testmath.bzz
+	tget	|2,30,/tmp/w/testmath.bzz
+	pushi 3	|2,31,/tmp/w/testmath.bzz
+	pushf 4.5	|2,34,/tmp/w/testmath.bzz
+	pushi 2	|2,38,/tmp/w/testmath.bzz
+	callc	|2,38,/tmp/w/testmath.bzz
+	pushi 2	|3,0,/tmp/w/testmath.bzz
+	callc	|3,0,/tmp/w/testmath.bzz
+	pop	|3,0,/tmp/w/testmath.bzz
+	pushnil	|3,3,/tmp/w/testmath.bzz
+	pushs 0	|3,3,/tmp/w/testmath.bzz
+	gload	|3,3,/tmp/w/testmath.bzz
+	pushs 6	|3,4,/tmp/w/testmath.bzz
+	pushs 2	|3,24,/tmp/w/testmath.bzz
+	gload	|3,24,/tmp/w/testmath.bzz
+	dup	|3,30,/tmp/w/testmath.bzz
+	pushs 7	|3,30,/tmp/w/testmath.bzz
+	tget	|3,30,/tmp/w/testmath.bzz
+	pushi 3	|3,31,/tmp/w/testmath.bzz
+	pushf 4.5	|3,34,/tmp/w/testmath.bzz
+	pushi 2	|3,38,/tmp/w/testmath.bzz
+	callc	|3,38,/tmp/w/testmath.bzz
+	pushi 2	|4,0,/tmp/w/testmath.bzz
+	callc	|4,0,/tmp/w/testmath.bzz
+	pop	|4,0,/tmp/w/testmath.bzz
+	pushnil	|4,3,/tmp/w/testmath.bzz
+	pushs 0	|4,3,/tmp/w/testmath.bzz
+	gload	|4,3,/tmp/w/testmath.bzz
+	pushs 8	|4,4,/tmp/w/testmath.bzz
+	pushs 2	|4,24,/tmp/w/testmath.bzz
+	gload	|4,24,/tmp/w/testmath.bzz
+	dup	|4,30,/tmp/w/testmath.bzz
+	pushs 0	|4,30,/tmp/w/testmath.bzz
+	tget	|4,30,/tmp/w/testmath.bzz
+	pushi 10	|4,31,/tmp/w/testmath.bzz
+	pushi 1	|4,34,/tmp/w/testmath.bzz
+	callc	|4,34,/tmp/w/testmath.bzz
+	pushi 2	|5,0,/tmp/w/testmath.bzz
+	callc	|5,0,/tmp/w/testmath.bzz
+	pop	|5,0,/tmp/w/testmath.bzz
+	pushnil	|5,3,/tmp/w/testmath.bzz
+	pushs 0	|5,3,/tmp/w/testmath.bzz
+	gload	|5,3,/tmp/w/testmath.bzz
+	pushs 9	|5,4,/tmp/w/testmath.bzz
+	pushs 2	|5,24,/tmp/w/testmath.bzz
+	gload	|5,24,/tmp/w/testmath.bzz
+	dup	|5,30,/tmp/w/testmath.bzz
+	pushs 10	|5,30,/tmp/w/testmath.bzz
+	tget	|5,30,/tmp/w/testmath.bzz
+	pushi 10	|5,31,/tmp/w/testmath.bzz
+	pushi 1	|5,34,/tmp/w/testmath.bzz
+	callc	|5,34,/tmp/w/testmath.bzz
+	pushi 2	|6,0,/tmp/w/testmath.bzz
+	callc	|6,0,/tmp/w/testmath.bzz
+	pop	|6,0,/tmp/w/testmath.bzz
+	pushnil	|6,3,/tmp/w/testmath.bzz
+	pushs 0	|6,3,/tmp/w/testmath.bzz
+	gload	|6,3,/tmp/w/testmath.bzz
+	pushs 11	|6,4,/tmp/w/testmath.bzz
+	pushs 2	|6,24,/tmp/w/testmath.bzz
+	gload	|6,24,/tmp/w/testmath.bzz
+	dup	|6,30,/tmp/w/testmath.bzz
+	pushs 12	|6,30,/tmp/w/testmath.bzz
+	tget	|6,30,/tmp/w/testmath.bzz
+	pushi 10	|6,31,/tmp/w/testmath.bzz
+	pushi 1	|6,34,/tmp/w/testmath.bzz
+	callc	|6,34,/tmp/w/testmath.bzz
+	pushi 2	|7,0,/tmp/w/testmath.bzz
+	callc	|7,0,/tmp/w/testmath.bzz
+	pop	|7,0,/tmp/w/testmath.bzz
+	pushnil	|7,3,/tmp/w/testmath.bzz
+	pushs 0	|7,3,/tmp/w/testmath.bzz
+	gload	|7,3,/tmp/w/testmath.bzz
+	pushs 13	|7,4,/tmp/w/testmath.bzz
+	pushs 2	|7,24,/tmp/w/testmath.bzz
+	gload	|7,24,/tmp/w/testmath.bzz
+	dup	|7,30,/tmp/w/testmath.bzz
+	pushs 14	|7,30,/tmp/w/testmath.bzz
+	tget	|7,30,/tmp/w/testmath.bzz
+	pushf 3.1415	|7,31,/tmp/w/testmath.bzz
+	pushi 1	|7,38,/tmp/w/testmath.bzz
+	callc	|7,38,/tmp/w/testmath.bzz
+	pushi 2	|8,0,/tmp/w/testmath.bzz
+	callc	|8,0,/tmp/w/testmath.bzz
+	pop	|8,0,/tmp/w/testmath.bzz
+	pushnil	|8,3,/tmp/w/testmath.bzz
+	pushs 0	|8,3,/tmp/w/testmath.bzz
+	gload	|8,3,/tmp/w/testmath.bzz
+	pushs 15	|8,4,/tmp/w/testmath.bzz
+	pushs 2	|8,24,/tmp/w/testmath.bzz
+	gload	|8,24,/tmp/w/testmath.bzz
+	dup	|8,30,/tmp/w/testmath.bzz
+	pushs 16	|8,30,/tmp/w/testmath.bzz
+	tget	|8,30,/tmp/w/testmath.bzz
+	pushf 3.1415	|8,31,/tmp/w/testmath.bzz
+	pushi 1	|8,38,/tmp/w/testmath.bzz
+	callc	|8,38,/tmp/w/testmath.bzz
+	pushi 2	|9,0,/tmp/w/testmath.bzz
+	callc	|9,0,/tmp/w/testmath.bzz
+	pop	|9,0,/tmp/w/testmath.bzz
+	pushnil	|9,3,/tmp/w/testmath.bzz
+	pushs 0	|9,3,/tmp/w/testmath.bzz
+	gload	|9,3,/tmp/w/testmath.bzz
+	pushs 17	|9,4,/tmp/w/testmath.bzz
+	pushs 2	|9,24,/tmp/w/testmath.bzz
+	gload	|9,24,/tmp/w/testmath.bzz
+	dup	|9,30,/tmp/w/testmath.bzz
+	pushs 18	|9,30,/tmp/w/testmath.bzz
+	tget	|9,30,/tmp/w/testmath.bzz
+	pushf 3.1415	|9,31,/tmp/w/testmath.bzz
+	pushi 1	|9,38,/tmp/w/testmath.bzz
+	callc	|9,38,/tmp/w/testmath.bzz
+	pushi 2	|10,0,/tmp/w/testmath.bzz
+	callc	|10,0,/tmp/w/testmath.bzz
+	pop	|10,0,/tmp/w/testmath.bzz
+	pushnil	|10,3,/tmp/w/testmath.bzz
+	pushs 0	|10,3,/tmp/w/testmath.bzz
+	gload	|10,3,/tmp/w/testmath.bzz
+	pushs 19	|10,4,/tmp/w/testmath.bzz
+	pushi 2	|10,16,/tmp/w/testmath.bzz
+	pushi 3	|10,18,/tmp/w/testmath.bzz
+	add	|10,19,/tmp/w/testmath.bzz
+	pushi 4	|10,20,/tmp/w/testmath.bzz
+	sub	|10,21,/tmp/w/testmath.bzz
+	pushi 2	|11,0,/tmp/w/testmath.bzz
+	callc	|11,0,/tmp/w/testmath.bzz
+	pop	|11,0,/tmp/w/testmath.bzz
+	pushnil	|11,3,/tmp/w/testmath.bzz
+	pushs 0	|11,3,/tmp/w/testmath.bzz
+	gload	|11,3,/tmp/w/testmath.bzz
+	pushs 20	|11,4,/tmp/w/testmath.bzz
+	pushi 2	|11,16,/tmp/w/testmath.bzz
+	pushi 3	|11,18,/tmp/w/testmath.bzz
+	mul	|11,19,/tmp/w/testmath.bzz
+	pushi 4	|11,20,/tmp/w/testmath.bzz
+	sub	|11,21,/tmp/w/testmath.bzz
+	pushi 2	|12,0,/tmp/w/testmath.bzz
+	callc	|12,0,/tmp/w/testmath.bzz
+	pop	|12,0,/tmp/w/testmath.bzz
+	pushnil	|12,3,/tmp/w/testmath.bzz
+	pushs 0	|12,3,/tmp/w/testmath.bzz
+	gload	|12,3,/tmp/w/testmath.bzz
+	pushs 21	|12,4,/tmp/w/testmath.bzz
+	pushi 2	|12,16,/tmp/w/testmath.bzz
+	pushi 3	|12,18,/tmp/w/testmath.bzz
+	pushi 4	|12,20,/tmp/w/testmath.bzz
+	mul	|12,21,/tmp/w/testmath.bzz
+	add	|12,21,/tmp/w/testmath.bzz
+	pushi 2	|13,0,/tmp/w/testmath.bzz
+	callc	|13,0,/tmp/w/testmath.bzz
+	pop	|13,0,/tmp/w/testmath.bzz
+	pushnil	|13,3,/tmp/w/testmath.bzz
+	pushs 0	|13,3,/tmp/w/testmath.bzz
+	gload	|13,3,/tmp/w/testmath.bzz
+	pushs 22	|13,4,/tmp/w/testmath.bzz
+	pushi 5	|13,26,/tmp/w/testmath.bzz
+	pushi 4	|13,29,/tmp/w/testmath.bzz
+	pushi 3	|13,32,/tmp/w/testmath.bzz
+	pushi 2	|13,35,/tmp/w/testmath.bzz
+	pushi 1	|13,37,/tmp/w/testmath.bzz
+	add	|13,38,/tmp/w/testmath.bzz
+	mul	|13,39,/tmp/w/testmath.bzz
+	mod	|13,40,/tmp/w/testmath.bzz
+	pow	|13,41,/tmp/w/testmath.bzz
+	pushi 2	|14,0,/tmp/w/testmath.bzz
+	callc	|14,0,/tmp/w/testmath.bzz
+	pop	|14,0,/tmp/w/testmath.bzz
+	pushnil	|14,3,/tmp/w/testmath.bzz
+	pushs 0	|14,3,/tmp/w/testmath.bzz
+	gload	|14,3,/tmp/w/testmath.bzz
+	pushs 23	|14,4,/tmp/w/testmath.bzz
+	pushs 2	|14,36,/tmp/w/testmath.bzz
+	gload	|14,36,/tmp/w/testmath.bzz
+	pushs 24	|14,40,/tmp/w/testmath.bzz
+	tget	|14,40,/tmp/w/testmath.bzz
+	dup	|14,48,/tmp/w/testmath.bzz
+	pushs 25	|14,48,/tmp/w/testmath.bzz
+	tget	|14,48,/tmp/w/testmath.bzz
+	pushi 1	|14,49,/tmp/w/testmath.bzz
+	pushi 2	|14,51,/tmp/w/testmath.bzz
+	pushi 2	|14,53,/tmp/w/testmath.bzz
+	callc	|14,53,/tmp/w/testmath.bzz
+	pushi 2	|0,1,(null)
+	callc	|0,1,(null)
+	pop	|0,1,(null)
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)

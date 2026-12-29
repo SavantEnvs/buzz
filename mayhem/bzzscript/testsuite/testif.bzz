@@ -1,0 +1,53 @@
+var a = 3-1
+var b = 6*7
+
+if (a != b) {
+  log("a != b")
+}
+else {
+  log("unsupported")
+}
+
+if (3-1 != 6*7) {
+  log("(3-1) != (6*7)")
+}
+else {
+  log("unsupported")
+}
+
+if (3-1 != 6*7) 
+{
+  log("(3-1) != (6*7)")
+}
+else {
+  log("unsupported")
+}
+
+if (3-1 != 6*7) 
+{
+  log("(3-1) != (6*7)")
+}
+else 
+{
+  log("unsupported")
+}
+
+
+if (3-1 != 6*7) {
+  log("(3-1) != (6*7)")
+}
+else 
+{
+  log("unsupported")
+}
+
+if ( "AA" == "BB" )
+  log( "String issue" )
+
+state = "IDLE"
+
+if( state == "GOHOME") {
+  log("String issue")
+} else {
+  log("IDLE != GOHOME")
+}

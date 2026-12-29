@@ -1,0 +1,253 @@
+!19
+'t
+'test
+'foreach
+'log
+' -> 
+'type
+'nil -> isnil? 
+'isnil
+' -> isnil ? 
+' -> isint ? 
+'isint
+' -> isfloat ? 
+'isfloat
+' -> isclosure ? 
+'isclosure
+' -> isstring ? 
+'isstring
+' -> istable ? 
+'istable
+
+	nop
+
+@__label_0
+	pushs 0	|1,2,/tmp/w/testtype.bzz
+	pusht	|2,2,/tmp/w/testtype.bzz
+	dup	|2,2,/tmp/w/testtype.bzz
+	pushi 0	|2,3,/tmp/w/testtype.bzz
+	pushnil	|2,7,/tmp/w/testtype.bzz
+	tput	|2,10,/tmp/w/testtype.bzz
+	dup	|2,10,/tmp/w/testtype.bzz
+	pushi 1	|3,3,/tmp/w/testtype.bzz
+	pushi 6	|3,7,/tmp/w/testtype.bzz
+	tput	|3,8,/tmp/w/testtype.bzz
+	dup	|3,8,/tmp/w/testtype.bzz
+	pushi 2	|4,3,/tmp/w/testtype.bzz
+	pushf 3.0	|4,7,/tmp/w/testtype.bzz
+	tput	|4,10,/tmp/w/testtype.bzz
+	dup	|4,10,/tmp/w/testtype.bzz
+	pushi 3	|5,3,/tmp/w/testtype.bzz
+	pushl @__label_1	|5,7,/tmp/w/testtype.bzz
+	tput	|5,28,/tmp/w/testtype.bzz
+	dup	|5,28,/tmp/w/testtype.bzz
+	pushi 4	|6,3,/tmp/w/testtype.bzz
+	pushs 1	|6,7,/tmp/w/testtype.bzz
+	tput	|6,13,/tmp/w/testtype.bzz
+	dup	|6,13,/tmp/w/testtype.bzz
+	pushi 5	|7,3,/tmp/w/testtype.bzz
+	pusht	|7,8,/tmp/w/testtype.bzz
+	tput	|8,0,/tmp/w/testtype.bzz
+	gstore	|10,0,/tmp/w/testtype.bzz
+	pushnil	|10,7,/tmp/w/testtype.bzz
+	pushs 2	|10,7,/tmp/w/testtype.bzz
+	gload	|10,7,/tmp/w/testtype.bzz
+	pushs 0	|10,9,/tmp/w/testtype.bzz
+	gload	|10,9,/tmp/w/testtype.bzz
+	pushl @__label_2	|10,11,/tmp/w/testtype.bzz
+	pushi 2	|14,0,/tmp/w/testtype.bzz
+	callc	|14,0,/tmp/w/testtype.bzz
+	pop	|14,0,/tmp/w/testtype.bzz
+	pushnil	|14,3,/tmp/w/testtype.bzz
+	pushs 3	|14,3,/tmp/w/testtype.bzz
+	gload	|14,3,/tmp/w/testtype.bzz
+	pushs 6	|14,4,/tmp/w/testtype.bzz
+	pushnil	|14,27,/tmp/w/testtype.bzz
+	pushs 7	|14,27,/tmp/w/testtype.bzz
+	gload	|14,27,/tmp/w/testtype.bzz
+	pushnil	|14,28,/tmp/w/testtype.bzz
+	pushi 1	|14,32,/tmp/w/testtype.bzz
+	callc	|14,32,/tmp/w/testtype.bzz
+	pushi 2	|16,0,/tmp/w/testtype.bzz
+	callc	|16,0,/tmp/w/testtype.bzz
+	pop	|16,0,/tmp/w/testtype.bzz
+	pushnil	|16,7,/tmp/w/testtype.bzz
+	pushs 2	|16,7,/tmp/w/testtype.bzz
+	gload	|16,7,/tmp/w/testtype.bzz
+	pushs 0	|16,9,/tmp/w/testtype.bzz
+	gload	|16,9,/tmp/w/testtype.bzz
+	pushl @__label_3	|16,11,/tmp/w/testtype.bzz
+	pushi 2	|20,0,/tmp/w/testtype.bzz
+	callc	|20,0,/tmp/w/testtype.bzz
+	pop	|20,0,/tmp/w/testtype.bzz
+	pushnil	|20,7,/tmp/w/testtype.bzz
+	pushs 2	|20,7,/tmp/w/testtype.bzz
+	gload	|20,7,/tmp/w/testtype.bzz
+	pushs 0	|20,9,/tmp/w/testtype.bzz
+	gload	|20,9,/tmp/w/testtype.bzz
+	pushl @__label_4	|20,11,/tmp/w/testtype.bzz
+	pushi 2	|24,0,/tmp/w/testtype.bzz
+	callc	|24,0,/tmp/w/testtype.bzz
+	pop	|24,0,/tmp/w/testtype.bzz
+	pushnil	|24,7,/tmp/w/testtype.bzz
+	pushs 2	|24,7,/tmp/w/testtype.bzz
+	gload	|24,7,/tmp/w/testtype.bzz
+	pushs 0	|24,9,/tmp/w/testtype.bzz
+	gload	|24,9,/tmp/w/testtype.bzz
+	pushl @__label_5	|24,11,/tmp/w/testtype.bzz
+	pushi 2	|28,0,/tmp/w/testtype.bzz
+	callc	|28,0,/tmp/w/testtype.bzz
+	pop	|28,0,/tmp/w/testtype.bzz
+	pushnil	|28,7,/tmp/w/testtype.bzz
+	pushs 2	|28,7,/tmp/w/testtype.bzz
+	gload	|28,7,/tmp/w/testtype.bzz
+	pushs 0	|28,9,/tmp/w/testtype.bzz
+	gload	|28,9,/tmp/w/testtype.bzz
+	pushl @__label_6	|28,11,/tmp/w/testtype.bzz
+	pushi 2	|32,0,/tmp/w/testtype.bzz
+	callc	|32,0,/tmp/w/testtype.bzz
+	pop	|32,0,/tmp/w/testtype.bzz
+	pushnil	|32,7,/tmp/w/testtype.bzz
+	pushs 2	|32,7,/tmp/w/testtype.bzz
+	gload	|32,7,/tmp/w/testtype.bzz
+	pushs 0	|32,9,/tmp/w/testtype.bzz
+	gload	|32,9,/tmp/w/testtype.bzz
+	pushl @__label_7	|32,11,/tmp/w/testtype.bzz
+	pushi 2	|36,0,/tmp/w/testtype.bzz
+	callc	|36,0,/tmp/w/testtype.bzz
+	pop	|36,0,/tmp/w/testtype.bzz
+	pushnil	|36,7,/tmp/w/testtype.bzz
+	pushs 2	|36,7,/tmp/w/testtype.bzz
+	gload	|36,7,/tmp/w/testtype.bzz
+	pushs 0	|36,9,/tmp/w/testtype.bzz
+	gload	|36,9,/tmp/w/testtype.bzz
+	pushl @__label_8	|36,11,/tmp/w/testtype.bzz
+	pushi 2	|0,1,(null)
+	callc	|0,1,(null)
+	pop	|0,1,(null)
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	ret0	|5,27,/tmp/w/testtype.bzz
+	ret0	|5,28,/tmp/w/testtype.bzz
+
+@__label_2
+	pushnil	|11,7,/tmp/w/testtype.bzz
+	pushs 3	|11,7,/tmp/w/testtype.bzz
+	gload	|11,7,/tmp/w/testtype.bzz
+	lload 1	|11,9,/tmp/w/testtype.bzz
+	pushs 4	|11,11,/tmp/w/testtype.bzz
+	pushnil	|11,23,/tmp/w/testtype.bzz
+	pushs 5	|11,23,/tmp/w/testtype.bzz
+	gload	|11,23,/tmp/w/testtype.bzz
+	lload 2	|11,25,/tmp/w/testtype.bzz
+	pushi 1	|11,26,/tmp/w/testtype.bzz
+	callc	|11,26,/tmp/w/testtype.bzz
+	pushi 3	|12,2,/tmp/w/testtype.bzz
+	callc	|12,2,/tmp/w/testtype.bzz
+	pop	|12,2,/tmp/w/testtype.bzz
+	ret0	|12,3,/tmp/w/testtype.bzz
+
+@__label_3
+	pushnil	|17,7,/tmp/w/testtype.bzz
+	pushs 3	|17,7,/tmp/w/testtype.bzz
+	gload	|17,7,/tmp/w/testtype.bzz
+	lload 1	|17,9,/tmp/w/testtype.bzz
+	pushs 8	|17,11,/tmp/w/testtype.bzz
+	pushnil	|17,32,/tmp/w/testtype.bzz
+	pushs 7	|17,32,/tmp/w/testtype.bzz
+	gload	|17,32,/tmp/w/testtype.bzz
+	lload 2	|17,34,/tmp/w/testtype.bzz
+	pushi 1	|17,35,/tmp/w/testtype.bzz
+	callc	|17,35,/tmp/w/testtype.bzz
+	pushi 3	|18,2,/tmp/w/testtype.bzz
+	callc	|18,2,/tmp/w/testtype.bzz
+	pop	|18,2,/tmp/w/testtype.bzz
+	ret0	|18,3,/tmp/w/testtype.bzz
+
+@__label_4
+	pushnil	|21,7,/tmp/w/testtype.bzz
+	pushs 3	|21,7,/tmp/w/testtype.bzz
+	gload	|21,7,/tmp/w/testtype.bzz
+	lload 1	|21,9,/tmp/w/testtype.bzz
+	pushs 9	|21,11,/tmp/w/testtype.bzz
+	pushnil	|21,32,/tmp/w/testtype.bzz
+	pushs 10	|21,32,/tmp/w/testtype.bzz
+	gload	|21,32,/tmp/w/testtype.bzz
+	lload 2	|21,34,/tmp/w/testtype.bzz
+	pushi 1	|21,35,/tmp/w/testtype.bzz
+	callc	|21,35,/tmp/w/testtype.bzz
+	pushi 3	|22,2,/tmp/w/testtype.bzz
+	callc	|22,2,/tmp/w/testtype.bzz
+	pop	|22,2,/tmp/w/testtype.bzz
+	ret0	|22,3,/tmp/w/testtype.bzz
+
+@__label_5
+	pushnil	|25,7,/tmp/w/testtype.bzz
+	pushs 3	|25,7,/tmp/w/testtype.bzz
+	gload	|25,7,/tmp/w/testtype.bzz
+	lload 1	|25,9,/tmp/w/testtype.bzz
+	pushs 11	|25,11,/tmp/w/testtype.bzz
+	pushnil	|25,36,/tmp/w/testtype.bzz
+	pushs 12	|25,36,/tmp/w/testtype.bzz
+	gload	|25,36,/tmp/w/testtype.bzz
+	lload 2	|25,38,/tmp/w/testtype.bzz
+	pushi 1	|25,39,/tmp/w/testtype.bzz
+	callc	|25,39,/tmp/w/testtype.bzz
+	pushi 3	|26,2,/tmp/w/testtype.bzz
+	callc	|26,2,/tmp/w/testtype.bzz
+	pop	|26,2,/tmp/w/testtype.bzz
+	ret0	|26,3,/tmp/w/testtype.bzz
+
+@__label_6
+	pushnil	|29,7,/tmp/w/testtype.bzz
+	pushs 3	|29,7,/tmp/w/testtype.bzz
+	gload	|29,7,/tmp/w/testtype.bzz
+	lload 1	|29,9,/tmp/w/testtype.bzz
+	pushs 13	|29,11,/tmp/w/testtype.bzz
+	pushnil	|29,40,/tmp/w/testtype.bzz
+	pushs 14	|29,40,/tmp/w/testtype.bzz
+	gload	|29,40,/tmp/w/testtype.bzz
+	lload 2	|29,42,/tmp/w/testtype.bzz
+	pushi 1	|29,43,/tmp/w/testtype.bzz
+	callc	|29,43,/tmp/w/testtype.bzz
+	pushi 3	|30,2,/tmp/w/testtype.bzz
+	callc	|30,2,/tmp/w/testtype.bzz
+	pop	|30,2,/tmp/w/testtype.bzz
+	ret0	|30,3,/tmp/w/testtype.bzz
+
+@__label_7
+	pushnil	|33,7,/tmp/w/testtype.bzz
+	pushs 3	|33,7,/tmp/w/testtype.bzz
+	gload	|33,7,/tmp/w/testtype.bzz
+	lload 1	|33,9,/tmp/w/testtype.bzz
+	pushs 15	|33,11,/tmp/w/testtype.bzz
+	pushnil	|33,38,/tmp/w/testtype.bzz
+	pushs 16	|33,38,/tmp/w/testtype.bzz
+	gload	|33,38,/tmp/w/testtype.bzz
+	lload 2	|33,40,/tmp/w/testtype.bzz
+	pushi 1	|33,41,/tmp/w/testtype.bzz
+	callc	|33,41,/tmp/w/testtype.bzz
+	pushi 3	|34,2,/tmp/w/testtype.bzz
+	callc	|34,2,/tmp/w/testtype.bzz
+	pop	|34,2,/tmp/w/testtype.bzz
+	ret0	|34,3,/tmp/w/testtype.bzz
+
+@__label_8
+	pushnil	|37,7,/tmp/w/testtype.bzz
+	pushs 3	|37,7,/tmp/w/testtype.bzz
+	gload	|37,7,/tmp/w/testtype.bzz
+	lload 1	|37,9,/tmp/w/testtype.bzz
+	pushs 17	|37,11,/tmp/w/testtype.bzz
+	pushnil	|37,36,/tmp/w/testtype.bzz
+	pushs 18	|37,36,/tmp/w/testtype.bzz
+	gload	|37,36,/tmp/w/testtype.bzz
+	lload 2	|37,38,/tmp/w/testtype.bzz
+	pushi 1	|37,39,/tmp/w/testtype.bzz
+	callc	|37,39,/tmp/w/testtype.bzz
+	pushi 3	|38,2,/tmp/w/testtype.bzz
+	callc	|38,2,/tmp/w/testtype.bzz
+	pop	|38,2,/tmp/w/testtype.bzz
+	ret0	|38,3,/tmp/w/testtype.bzz

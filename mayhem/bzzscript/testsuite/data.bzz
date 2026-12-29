@@ -1,0 +1,12 @@
+var t = {}
+t.a = 10
+t.b = 32
+t[3] = "three"
+log("a+b=", t.a + t.b)
+log("size=", size(t))
+log("idx=", t[3])
+var mk = function(x) { return function(y) { return x * y } }
+var times6 = mk(6)
+log("closure=", times6(7))
+log("str=", string.length("hello"), " ", string.sub("hello world", 6, 11))
+log("math=", math.sqrt(144.0), " ", math.abs(-5))

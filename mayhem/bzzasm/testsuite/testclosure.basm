@@ -1,0 +1,19 @@
+!1
+'g
+
+	pushs 0
+	pushcn @__label_1
+	gstore
+	nop
+
+@__label_0
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	lload 1	|13,11,/tmp/w/testclosure.bzz
+	lload 2	|14,0,/tmp/w/testclosure.bzz
+	sub	|14,0,/tmp/w/testclosure.bzz
+	ret1	|14,0,/tmp/w/testclosure.bzz
+	ret0	|0,1,(null)

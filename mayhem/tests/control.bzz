@@ -1,0 +1,17 @@
+var total = 0
+var i = 0
+while(i < 10) {
+  total = total + i
+  i = i + 1
+}
+log("while=", total)
+var f = 1
+var k = 0
+for(k = 1, k <= 5, k = k + 1) f = f * k
+log("fact=", f)
+if(total > 40) log("big") else log("small")
+function fib(n) {
+  if(n < 2) return n
+  return fib(n - 1) + fib(n - 2)
+}
+log("fib=", fib(15))

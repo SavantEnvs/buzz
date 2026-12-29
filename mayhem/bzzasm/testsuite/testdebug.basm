@@ -1,0 +1,127 @@
+!13
+'init
+'set_wheels
+'id
+'debug
+'trajectory
+'enable
+'step
+'print
+'ciao
+'rays
+'add
+'reset
+'destroy
+
+	pushs 0
+	pushcn @__label_1
+	gstore
+	pushs 6
+	pushcn @__label_4
+	gstore
+	pushs 11
+	pushcn @__label_5
+	gstore
+	pushs 12
+	pushcn @__label_6
+	gstore
+	nop
+
+@__label_0
+
+@__exitpoint	|0,1,(null)
+	done	|0,1,(null)
+
+@__label_1
+	pushnil	|2,12,/tmp/w/testdebug.bzz
+	pushs 1	|2,12,/tmp/w/testdebug.bzz
+	gload	|2,12,/tmp/w/testdebug.bzz
+	pushf 10.0	|2,13,/tmp/w/testdebug.bzz
+	pushf 5.0	|2,18,/tmp/w/testdebug.bzz
+	pushi 2	|3,2,/tmp/w/testdebug.bzz
+	callc	|3,2,/tmp/w/testdebug.bzz
+	pop	|3,2,/tmp/w/testdebug.bzz
+	pushs 2	|3,8,/tmp/w/testdebug.bzz
+	gload	|3,8,/tmp/w/testdebug.bzz
+	pushi 2	|3,10,/tmp/w/testdebug.bzz
+	lt	|3,11,/tmp/w/testdebug.bzz
+	jumpz @__label_2	|3,13,/tmp/w/testdebug.bzz
+	pushs 3	|4,9,/tmp/w/testdebug.bzz
+	gload	|4,9,/tmp/w/testdebug.bzz
+	pushs 4	|4,20,/tmp/w/testdebug.bzz
+	tget	|4,20,/tmp/w/testdebug.bzz
+	dup	|4,27,/tmp/w/testdebug.bzz
+	pushs 5	|4,27,/tmp/w/testdebug.bzz
+	tget	|4,27,/tmp/w/testdebug.bzz
+	pushi 100	|4,28,/tmp/w/testdebug.bzz
+	pushi 1	|5,2,/tmp/w/testdebug.bzz
+	callc	|5,2,/tmp/w/testdebug.bzz
+	pop	|5,2,/tmp/w/testdebug.bzz
+@__label_2	|6,0,/tmp/w/testdebug.bzz
+	ret0	|8,0,/tmp/w/testdebug.bzz
+
+@__label_4
+	pushs 3	|9,6,/tmp/w/testdebug.bzz
+	gload	|9,6,/tmp/w/testdebug.bzz
+	dup	|9,12,/tmp/w/testdebug.bzz
+	pushs 7	|9,12,/tmp/w/testdebug.bzz
+	tget	|9,12,/tmp/w/testdebug.bzz
+	pushs 8	|9,13,/tmp/w/testdebug.bzz
+	pushi 1	|10,1,/tmp/w/testdebug.bzz
+	callc	|10,1,/tmp/w/testdebug.bzz
+	pop	|10,1,/tmp/w/testdebug.bzz
+	pushs 3	|10,6,/tmp/w/testdebug.bzz
+	gload	|10,6,/tmp/w/testdebug.bzz
+	pushs 9	|10,11,/tmp/w/testdebug.bzz
+	tget	|10,11,/tmp/w/testdebug.bzz
+	dup	|10,15,/tmp/w/testdebug.bzz
+	pushs 10	|10,15,/tmp/w/testdebug.bzz
+	tget	|10,15,/tmp/w/testdebug.bzz
+	pushi 255	|10,16,/tmp/w/testdebug.bzz
+	pushi 0	|10,21,/tmp/w/testdebug.bzz
+	pushi 0	|10,24,/tmp/w/testdebug.bzz
+	pushf 1.0	|10,27,/tmp/w/testdebug.bzz
+	pushf 0.0	|10,32,/tmp/w/testdebug.bzz
+	pushf 0.0	|10,37,/tmp/w/testdebug.bzz
+	pushi 6	|11,2,/tmp/w/testdebug.bzz
+	callc	|11,2,/tmp/w/testdebug.bzz
+	pop	|11,2,/tmp/w/testdebug.bzz
+	pushs 3	|11,7,/tmp/w/testdebug.bzz
+	gload	|11,7,/tmp/w/testdebug.bzz
+	pushs 9	|11,12,/tmp/w/testdebug.bzz
+	tget	|11,12,/tmp/w/testdebug.bzz
+	dup	|11,16,/tmp/w/testdebug.bzz
+	pushs 10	|11,16,/tmp/w/testdebug.bzz
+	tget	|11,16,/tmp/w/testdebug.bzz
+	pushi 0	|11,17,/tmp/w/testdebug.bzz
+	pushi 255	|11,20,/tmp/w/testdebug.bzz
+	pushi 0	|11,25,/tmp/w/testdebug.bzz
+	pushf 0.0	|11,28,/tmp/w/testdebug.bzz
+	pushf 1.0	|11,33,/tmp/w/testdebug.bzz
+	pushf 0.0	|11,38,/tmp/w/testdebug.bzz
+	pushi 6	|12,2,/tmp/w/testdebug.bzz
+	callc	|12,2,/tmp/w/testdebug.bzz
+	pop	|12,2,/tmp/w/testdebug.bzz
+	pushs 3	|12,7,/tmp/w/testdebug.bzz
+	gload	|12,7,/tmp/w/testdebug.bzz
+	pushs 9	|12,12,/tmp/w/testdebug.bzz
+	tget	|12,12,/tmp/w/testdebug.bzz
+	dup	|12,16,/tmp/w/testdebug.bzz
+	pushs 10	|12,16,/tmp/w/testdebug.bzz
+	tget	|12,16,/tmp/w/testdebug.bzz
+	pushi 0	|12,17,/tmp/w/testdebug.bzz
+	pushi 0	|12,20,/tmp/w/testdebug.bzz
+	pushi 255	|12,23,/tmp/w/testdebug.bzz
+	pushf 0.0	|12,28,/tmp/w/testdebug.bzz
+	pushf 0.0	|12,33,/tmp/w/testdebug.bzz
+	pushf 1.0	|12,38,/tmp/w/testdebug.bzz
+	pushi 6	|13,0,/tmp/w/testdebug.bzz
+	callc	|13,0,/tmp/w/testdebug.bzz
+	pop	|13,0,/tmp/w/testdebug.bzz
+	ret0	|15,0,/tmp/w/testdebug.bzz
+
+@__label_5
+	ret0	|18,0,/tmp/w/testdebug.bzz
+
+@__label_6
+	ret0	|0,1,(null)
